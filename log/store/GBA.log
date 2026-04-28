@@ -1,0 +1,478 @@
+====================config file====================
+[file]
+data_path  :  ../data/GBA
+data_name  :  flowgba.npz
+save_path  :  ../garage/GBA/gba
+save_img_path  :  ../img/GBA/gba
+log  :  ../log/GBA.log
+[data]
+batch_size  :  64
+input_len  :  12
+output_len  :  12
+train_ratio  :  0.6
+val_ratio  :  0.2
+time_of_day  :  96
+feature_num  :  2
+[train]
+learning_rate  :  2e-3
+weight_decay  :  1e-4
+milestones  :  1,35,40
+lr_decay  :  0.5
+max_epoch  :  80
+max_early_stop  :  40
+[param]
+node_num  :  2352
+n_hid  :  256
+n_emb  :  256
+layers  :  1
+dropout  :  0.1
+head_num  :  1
+====================config end=====================
+
+Trainset:	x-(21001, 12, 2352, 3)	y-(21001, 12, 2352, 1)
+Valset:  	x-(6985, 12, 2352, 3)  	y-(6985, 12, 2352, 1)
+Testset:	x-(6985, 12, 2352, 3)	y-(6985, 12, 2352, 1)
+
+Start training on 1773300083.9816, seed : 595
+
+Epoch 001 training start.
+mean train mae : 38.9071
+mean valid mae : 31.4320
+Epoch 001 training end, time : 93.1642
+
+Epoch 002 training start.
+mean train mae : 27.4429
+mean valid mae : 24.7583
+Epoch 002 training end, time : 96.0806
+
+Epoch 003 training start.
+mean train mae : 25.4314
+mean valid mae : 24.5834
+Epoch 003 training end, time : 96.7036
+
+Epoch 004 training start.
+mean train mae : 24.3598
+mean valid mae : 23.5684
+Epoch 004 training end, time : 98.3466
+
+Epoch 005 training start.
+mean train mae : 23.7370
+mean valid mae : 23.0039
+Epoch 005 training end, time : 97.5063
+
+Epoch 006 training start.
+mean train mae : 23.0997
+mean valid mae : 23.6691
+Epoch 006 training end, time : 96.8561
+
+Epoch 007 training start.
+mean train mae : 22.5660
+mean valid mae : 22.4326
+Epoch 007 training end, time : 97.4065
+
+Epoch 008 training start.
+mean train mae : 21.9677
+mean valid mae : 20.9414
+Epoch 008 training end, time : 97.2011
+
+Epoch 009 training start.
+mean train mae : 21.5810
+mean valid mae : 20.9897
+Epoch 009 training end, time : 97.8818
+
+Epoch 010 training start.
+mean train mae : 21.3804
+mean valid mae : 20.4335
+Epoch 010 training end, time : 98.4072
+
+Epoch 011 training start.
+mean train mae : 21.0768
+mean valid mae : 20.2526
+Epoch 011 training end, time : 97.9237
+
+Epoch 012 training start.
+mean train mae : 20.9243
+mean valid mae : 20.3009
+Epoch 012 training end, time : 96.1462
+
+Epoch 013 training start.
+mean train mae : 20.7022
+mean valid mae : 20.0775
+Epoch 013 training end, time : 98.3525
+
+Epoch 014 training start.
+mean train mae : 20.5084
+mean valid mae : 19.8954
+Epoch 014 training end, time : 98.5032
+
+Epoch 015 training start.
+mean train mae : 20.3774
+mean valid mae : 20.1289
+Epoch 015 training end, time : 99.0688
+
+Epoch 016 training start.
+mean train mae : 20.1772
+mean valid mae : 19.9412
+Epoch 016 training end, time : 97.6581
+
+Epoch 017 training start.
+mean train mae : 20.0513
+mean valid mae : 19.6638
+Epoch 017 training end, time : 96.8212
+
+Epoch 018 training start.
+mean train mae : 19.9237
+mean valid mae : 19.6841
+Epoch 018 training end, time : 97.1597
+
+Epoch 019 training start.
+mean train mae : 19.9014
+mean valid mae : 19.6675
+Epoch 019 training end, time : 96.8539
+
+Epoch 020 training start.
+mean train mae : 19.7131
+mean valid mae : 19.1141
+Epoch 020 training end, time : 95.1530
+
+Epoch 021 training start.
+mean train mae : 19.5892
+mean valid mae : 19.2585
+Epoch 021 training end, time : 96.2567
+
+Epoch 022 training start.
+mean train mae : 19.5221
+mean valid mae : 19.1026
+Epoch 022 training end, time : 96.9501
+Mean test MAE : 20.3478
+MAE :  3 : 17.4987, 6 : 20.3989, 12 : 24.9403, avg : 20.4140
+
+Epoch 023 training start.
+mean train mae : 19.4216
+mean valid mae : 19.1778
+Epoch 023 training end, time : 99.2933
+
+Epoch 024 training start.
+mean train mae : 19.3720
+mean valid mae : 18.9695
+Epoch 024 training end, time : 98.6650
+Mean test MAE : 20.2259
+MAE :  3 : 17.4889, 6 : 20.5666, 12 : 24.5911, avg : 20.2875
+
+Epoch 025 training start.
+mean train mae : 19.2421
+mean valid mae : 19.4741
+Epoch 025 training end, time : 98.6168
+
+Epoch 026 training start.
+mean train mae : 19.2259
+mean valid mae : 19.0656
+Epoch 026 training end, time : 98.3032
+
+Epoch 027 training start.
+mean train mae : 19.1354
+mean valid mae : 18.6911
+Epoch 027 training end, time : 98.0593
+Mean test MAE : 20.3574
+MAE :  3 : 17.2667, 6 : 20.4237, 12 : 25.3680, avg : 20.4300
+
+Epoch 028 training start.
+mean train mae : 19.0526
+mean valid mae : 18.9776
+Epoch 028 training end, time : 97.8060
+
+Epoch 029 training start.
+mean train mae : 18.9309
+mean valid mae : 18.5179
+Epoch 029 training end, time : 98.4337
+Mean test MAE : 20.1312
+MAE :  3 : 17.2570, 6 : 20.4059, 12 : 24.5723, avg : 20.2014
+
+Epoch 030 training start.
+mean train mae : 18.9085
+mean valid mae : 18.7502
+Epoch 030 training end, time : 98.0755
+
+Epoch 031 training start.
+mean train mae : 18.8415
+mean valid mae : 18.6225
+Epoch 031 training end, time : 98.7206
+
+Epoch 032 training start.
+mean train mae : 18.8427
+mean valid mae : 19.0824
+Epoch 032 training end, time : 99.3607
+
+Epoch 033 training start.
+mean train mae : 18.7782
+mean valid mae : 18.6326
+Epoch 033 training end, time : 97.3777
+
+Epoch 034 training start.
+mean train mae : 18.6940
+mean valid mae : 18.6465
+Epoch 034 training end, time : 97.4611
+
+Epoch 035 training start.
+mean train mae : 18.6963
+mean valid mae : 18.6437
+Epoch 035 training end, time : 98.6491
+
+Epoch 036 training start.
+mean train mae : 18.3526
+mean valid mae : 18.2731
+Epoch 036 training end, time : 97.4269
+Mean test MAE : 19.7506
+MAE :  3 : 17.0019, 6 : 19.8955, 12 : 24.0485, avg : 19.8217
+
+Epoch 037 training start.
+mean train mae : 18.2977
+mean valid mae : 18.4849
+Epoch 037 training end, time : 98.6213
+
+Epoch 038 training start.
+mean train mae : 18.2572
+mean valid mae : 18.0743
+Epoch 038 training end, time : 100.2856
+Mean test MAE : 19.6533
+MAE :  3 : 16.8456, 6 : 19.7367, 12 : 24.1886, avg : 19.7222
+
+Epoch 039 training start.
+mean train mae : 18.2277
+mean valid mae : 18.0249
+Epoch 039 training end, time : 99.1481
+Mean test MAE : 19.7211
+MAE :  3 : 16.9742, 6 : 19.9198, 12 : 24.0480, avg : 19.7926
+
+Epoch 040 training start.
+mean train mae : 18.1825
+mean valid mae : 18.1329
+Epoch 040 training end, time : 97.4879
+
+Epoch 041 training start.
+mean train mae : 18.0666
+mean valid mae : 17.9430
+Epoch 041 training end, time : 99.9815
+Mean test MAE : 19.5391
+MAE :  3 : 16.8318, 6 : 19.7002, 12 : 23.7976, avg : 19.6073
+
+Epoch 042 training start.
+mean train mae : 18.0178
+mean valid mae : 17.8500
+Epoch 042 training end, time : 98.4955
+Mean test MAE : 19.3619
+MAE :  3 : 16.7482, 6 : 19.5511, 12 : 23.4905, avg : 19.4285
+
+Epoch 043 training start.
+mean train mae : 17.9892
+mean valid mae : 17.9052
+Epoch 043 training end, time : 97.9449
+
+Epoch 044 training start.
+mean train mae : 17.9656
+mean valid mae : 17.8916
+Epoch 044 training end, time : 98.9015
+
+Epoch 045 training start.
+mean train mae : 17.9333
+mean valid mae : 17.8461
+Epoch 045 training end, time : 97.7578
+Mean test MAE : 19.4951
+MAE :  3 : 16.8221, 6 : 19.6838, 12 : 23.7152, avg : 19.5640
+
+Epoch 046 training start.
+mean train mae : 17.9440
+mean valid mae : 17.8639
+Epoch 046 training end, time : 98.9459
+
+Epoch 047 training start.
+mean train mae : 17.9193
+mean valid mae : 17.9243
+Epoch 047 training end, time : 98.2870
+
+Epoch 048 training start.
+mean train mae : 17.9213
+mean valid mae : 17.8393
+Epoch 048 training end, time : 97.9132
+Mean test MAE : 19.3764
+MAE :  3 : 16.7057, 6 : 19.5835, 12 : 23.5376, avg : 19.4447
+
+Epoch 049 training start.
+mean train mae : 17.8901
+mean valid mae : 17.7745
+Epoch 049 training end, time : 98.4163
+Mean test MAE : 19.4004
+MAE :  3 : 16.7111, 6 : 19.5816, 12 : 23.6098, avg : 19.4677
+
+Epoch 050 training start.
+mean train mae : 17.8940
+mean valid mae : 17.8834
+Epoch 050 training end, time : 97.0794
+
+Epoch 051 training start.
+mean train mae : 17.8745
+mean valid mae : 17.7342
+Epoch 051 training end, time : 101.9896
+Mean test MAE : 19.4576
+MAE :  3 : 16.7611, 6 : 19.6396, 12 : 23.6572, avg : 19.5260
+
+Epoch 052 training start.
+mean train mae : 17.8723
+mean valid mae : 17.7674
+Epoch 052 training end, time : 111.1433
+
+Epoch 053 training start.
+mean train mae : 17.8385
+mean valid mae : 17.8647
+Epoch 053 training end, time : 103.1381
+
+Epoch 054 training start.
+mean train mae : 17.8375
+mean valid mae : 17.8240
+Epoch 054 training end, time : 102.6408
+
+Epoch 055 training start.
+mean train mae : 17.8147
+mean valid mae : 17.7017
+Epoch 055 training end, time : 101.4294
+Mean test MAE : 19.4008
+MAE :  3 : 16.8285, 6 : 19.5889, 12 : 23.5718, avg : 19.4701
+
+Epoch 056 training start.
+mean train mae : 17.8029
+mean valid mae : 17.8598
+Epoch 056 training end, time : 102.8043
+
+Epoch 057 training start.
+mean train mae : 17.8072
+mean valid mae : 17.7411
+Epoch 057 training end, time : 104.0485
+
+Epoch 058 training start.
+mean train mae : 17.7774
+mean valid mae : 17.7433
+Epoch 058 training end, time : 103.3965
+
+Epoch 059 training start.
+mean train mae : 17.7772
+mean valid mae : 17.7284
+Epoch 059 training end, time : 103.6372
+
+Epoch 060 training start.
+mean train mae : 17.7679
+mean valid mae : 17.8763
+Epoch 060 training end, time : 105.9199
+
+Epoch 061 training start.
+mean train mae : 17.7524
+mean valid mae : 17.7609
+Epoch 061 training end, time : 104.3966
+
+Epoch 062 training start.
+mean train mae : 17.7541
+mean valid mae : 17.7642
+Epoch 062 training end, time : 102.6480
+
+Epoch 063 training start.
+mean train mae : 17.7315
+mean valid mae : 17.7202
+Epoch 063 training end, time : 103.0417
+
+Epoch 064 training start.
+mean train mae : 17.7194
+mean valid mae : 17.8177
+Epoch 064 training end, time : 102.7106
+
+Epoch 065 training start.
+mean train mae : 17.7413
+mean valid mae : 17.6756
+Epoch 065 training end, time : 106.3195
+Mean test MAE : 19.3874
+MAE :  3 : 16.7347, 6 : 19.5464, 12 : 23.5003, avg : 19.4547
+
+Epoch 066 training start.
+mean train mae : 17.7199
+mean valid mae : 17.6674
+Epoch 066 training end, time : 105.6573
+Mean test MAE : 19.4018
+MAE :  3 : 16.7117, 6 : 19.5810, 12 : 23.5344, avg : 19.4712
+
+Epoch 067 training start.
+mean train mae : 17.7079
+mean valid mae : 17.8382
+Epoch 067 training end, time : 102.9268
+
+Epoch 068 training start.
+mean train mae : 17.6955
+mean valid mae : 17.7193
+Epoch 068 training end, time : 103.6806
+
+Epoch 069 training start.
+mean train mae : 17.6928
+mean valid mae : 17.7318
+Epoch 069 training end, time : 104.9004
+
+Epoch 070 training start.
+mean train mae : 17.6795
+mean valid mae : 17.7722
+Epoch 070 training end, time : 103.9398
+
+Epoch 071 training start.
+mean train mae : 17.6710
+mean valid mae : 17.6339
+Epoch 071 training end, time : 102.5591
+Mean test MAE : 19.3353
+MAE :  3 : 16.6762, 6 : 19.5373, 12 : 23.5137, avg : 19.4037
+
+Epoch 072 training start.
+mean train mae : 17.6385
+mean valid mae : 17.6951
+Epoch 072 training end, time : 104.7330
+
+Epoch 073 training start.
+mean train mae : 17.6445
+mean valid mae : 17.6975
+Epoch 073 training end, time : 103.4291
+
+Epoch 074 training start.
+mean train mae : 17.6536
+mean valid mae : 17.6943
+Epoch 074 training end, time : 102.7409
+
+Epoch 075 training start.
+mean train mae : 17.6356
+mean valid mae : 17.6420
+Epoch 075 training end, time : 99.2079
+
+Epoch 076 training start.
+mean train mae : 17.6348
+mean valid mae : 17.6513
+Epoch 076 training end, time : 97.7042
+
+Epoch 077 training start.
+mean train mae : 17.5988
+mean valid mae : 17.5477
+Epoch 077 training end, time : 99.5887
+Mean test MAE : 19.3274
+MAE :  3 : 16.6839, 6 : 19.5228, 12 : 23.4464, avg : 19.3957
+
+Epoch 078 training start.
+mean train mae : 17.5976
+mean valid mae : 17.6928
+Epoch 078 training end, time : 98.8972
+
+Epoch 079 training start.
+mean train mae : 17.5823
+mean valid mae : 17.9266
+Epoch 079 training end, time : 100.2883
+
+Epoch 080 training start.
+mean train mae : 17.6029
+mean valid mae : 17.7592
+Epoch 080 training end, time : 99.2317
+Best loss on epoch 77, with path [../garage/GBA/gba_seed_595_17.55.pth]
+Mean test MAE : 19.3274
+MAE :  3 : 16.6839, 6 : 19.5228, 12 : 23.4464, avg : 19.3957
+End training on 1773308298.1949, total time : 8214.2133, seed : 595
+
+

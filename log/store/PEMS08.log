@@ -1,0 +1,2390 @@
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1768626695.9731, seed : 595
+
+Epoch 001 training start.
+mean train loss : 27.0392, mean train mae : 27.5167
+mean valid loss : 21.2636, mean valid mae : 21.7323
+Epoch 001 training end, time : 6.7137
+
+Epoch 002 training start.
+mean train loss : 20.1587, mean train mae : 20.6402
+mean valid loss : 20.7227, mean valid mae : 21.1856
+Epoch 002 training end, time : 6.1862
+
+Epoch 003 training start.
+mean train loss : 18.8809, mean train mae : 19.3616
+mean valid loss : 18.1873, mean valid mae : 18.6497
+Epoch 003 training end, time : 6.2498
+
+Epoch 004 training start.
+mean train loss : 17.8820, mean train mae : 18.3629
+mean valid loss : 17.7233, mean valid mae : 18.1898
+Epoch 004 training end, time : 6.3145
+
+Epoch 005 training start.
+mean train loss : 17.5872, mean train mae : 18.0680
+mean valid loss : 17.3598, mean valid mae : 17.8255
+Epoch 005 training end, time : 6.2849
+
+Epoch 006 training start.
+mean train loss : 17.1960, mean train mae : 17.6772
+mean valid loss : 17.1718, mean valid mae : 17.6377
+Epoch 006 training end, time : 6.2135
+
+Epoch 007 training start.
+mean train loss : 16.9659, mean train mae : 17.4464
+mean valid loss : 16.8559, mean valid mae : 17.3248
+Epoch 007 training end, time : 6.2632
+
+Epoch 008 training start.
+mean train loss : 16.7533, mean train mae : 17.2335
+mean valid loss : 16.9499, mean valid mae : 17.4074
+Epoch 008 training end, time : 6.3353
+
+Epoch 009 training start.
+mean train loss : 16.5751, mean train mae : 17.0545
+mean valid loss : 16.9204, mean valid mae : 17.3907
+Epoch 009 training end, time : 6.3528
+
+Epoch 010 training start.
+mean train loss : 16.2719, mean train mae : 16.7516
+mean valid loss : 16.1754, mean valid mae : 16.6339
+Epoch 010 training end, time : 6.2433
+
+Epoch 011 training start.
+mean train loss : 16.0275, mean train mae : 16.5070
+mean valid loss : 16.7275, mean valid mae : 17.1775
+Epoch 011 training end, time : 6.3258
+
+Epoch 012 training start.
+mean train loss : 15.9010, mean train mae : 16.3803
+mean valid loss : 15.9571, mean valid mae : 16.4072
+Epoch 012 training end, time : 6.4550
+
+Epoch 013 training start.
+mean train loss : 15.7251, mean train mae : 16.2036
+mean valid loss : 16.0564, mean valid mae : 16.5192
+Epoch 013 training end, time : 6.3549
+
+Epoch 014 training start.
+mean train loss : 15.5387, mean train mae : 16.0167
+mean valid loss : 15.5619, mean valid mae : 16.0246
+Epoch 014 training end, time : 6.2982
+
+Epoch 015 training start.
+mean train loss : 15.4826, mean train mae : 15.9596
+mean valid loss : 15.6601, mean valid mae : 16.1226
+Epoch 015 training end, time : 6.3378
+
+Epoch 016 training start.
+mean train loss : 15.2785, mean train mae : 15.7557
+mean valid loss : 15.3923, mean valid mae : 15.8499
+Epoch 016 training end, time : 6.3528
+
+Epoch 017 training start.
+mean train loss : 15.2458, mean train mae : 15.7223
+mean valid loss : 15.9813, mean valid mae : 16.4245
+Epoch 017 training end, time : 6.3409
+
+Epoch 018 training start.
+mean train loss : 15.0692, mean train mae : 15.5451
+mean valid loss : 15.2121, mean valid mae : 15.6742
+Epoch 018 training end, time : 6.2509
+
+Epoch 019 training start.
+mean train loss : 14.9162, mean train mae : 15.3924
+mean valid loss : 15.1295, mean valid mae : 15.5894
+Epoch 019 training end, time : 6.2281
+
+Epoch 020 training start.
+mean train loss : 14.8425, mean train mae : 15.3193
+mean valid loss : 14.8916, mean valid mae : 15.3509
+Epoch 020 training end, time : 6.2053
+
+Epoch 021 training start.
+mean train loss : 14.7621, mean train mae : 15.2386
+mean valid loss : 15.3153, mean valid mae : 15.7693
+Epoch 021 training end, time : 6.1967
+
+Epoch 022 training start.
+mean train loss : 14.6996, mean train mae : 15.1763
+mean valid loss : 15.3711, mean valid mae : 15.8215
+Epoch 022 training end, time : 6.2207
+
+Epoch 023 training start.
+mean train loss : 14.5619, mean train mae : 15.0384
+mean valid loss : 14.5525, mean valid mae : 15.0052
+Epoch 023 training end, time : 6.2151
+
+Epoch 024 training start.
+mean train loss : 14.7051, mean train mae : 15.1802
+mean valid loss : 14.5314, mean valid mae : 14.9873
+Epoch 024 training end, time : 6.2372
+
+Epoch 025 training start.
+mean train loss : 14.3769, mean train mae : 14.8531
+mean valid loss : 14.6638, mean valid mae : 15.1216
+Epoch 025 training end, time : 6.2361
+
+Epoch 026 training start.
+mean train loss : 14.3804, mean train mae : 14.8562
+mean valid loss : 15.0032, mean valid mae : 15.4552
+Epoch 026 training end, time : 6.3336
+
+Epoch 027 training start.
+mean train loss : 14.3013, mean train mae : 14.7768
+mean valid loss : 14.5223, mean valid mae : 14.9791
+Epoch 027 training end, time : 6.3390
+
+Epoch 028 training start.
+mean train loss : 14.2645, mean train mae : 14.7399
+mean valid loss : 14.8289, mean valid mae : 15.2783
+Epoch 028 training end, time : 6.3165
+
+Epoch 029 training start.
+mean train loss : 14.2579, mean train mae : 14.7328
+mean valid loss : 14.5492, mean valid mae : 15.0020
+Epoch 029 training end, time : 6.2838
+
+Epoch 030 training start.
+mean train loss : 14.3113, mean train mae : 14.7860
+mean valid loss : 14.3590, mean valid mae : 14.8139
+Epoch 030 training end, time : 6.2255
+
+Epoch 031 training start.
+mean train loss : 13.6723, mean train mae : 14.1455
+mean valid loss : 13.9481, mean valid mae : 14.3967
+Epoch 031 training end, time : 6.1375
+
+Epoch 032 training start.
+mean train loss : 13.5682, mean train mae : 14.0408
+mean valid loss : 13.9427, mean valid mae : 14.3902
+Epoch 032 training end, time : 6.1682
+
+Epoch 033 training start.
+mean train loss : 13.5484, mean train mae : 14.0207
+mean valid loss : 13.9231, mean valid mae : 14.3713
+Epoch 033 training end, time : 6.1761
+
+Epoch 034 training start.
+mean train loss : 13.5129, mean train mae : 13.9850
+mean valid loss : 13.9086, mean valid mae : 14.3551
+Epoch 034 training end, time : 6.2768
+
+Epoch 035 training start.
+mean train loss : 13.5048, mean train mae : 13.9766
+mean valid loss : 13.9097, mean valid mae : 14.3577
+Epoch 035 training end, time : 6.3538
+
+Epoch 036 training start.
+mean train loss : 13.4932, mean train mae : 13.9649
+mean valid loss : 13.8968, mean valid mae : 14.3430
+Epoch 036 training end, time : 6.4504
+
+Epoch 037 training start.
+mean train loss : 13.4659, mean train mae : 13.9375
+mean valid loss : 13.9112, mean valid mae : 14.3579
+Epoch 037 training end, time : 6.4314
+
+Epoch 038 training start.
+mean train loss : 13.4612, mean train mae : 13.9329
+mean valid loss : 13.8923, mean valid mae : 14.3385
+Epoch 038 training end, time : 6.4419
+
+Epoch 039 training start.
+mean train loss : 13.4438, mean train mae : 13.9155
+mean valid loss : 13.8719, mean valid mae : 14.3189
+Epoch 039 training end, time : 6.4298
+
+Epoch 040 training start.
+mean train loss : 13.4316, mean train mae : 13.9031
+mean valid loss : 13.8641, mean valid mae : 14.3098
+Epoch 040 training end, time : 6.4207
+
+Epoch 041 training start.
+mean train loss : 13.4168, mean train mae : 13.8882
+mean valid loss : 13.8951, mean valid mae : 14.3414
+Epoch 041 training end, time : 6.2627
+
+Epoch 042 training start.
+mean train loss : 13.4201, mean train mae : 13.8911
+mean valid loss : 13.8635, mean valid mae : 14.3093
+Epoch 042 training end, time : 6.4543
+
+Epoch 043 training start.
+mean train loss : 13.3984, mean train mae : 13.8696
+mean valid loss : 13.8738, mean valid mae : 14.3192
+Epoch 043 training end, time : 6.4217
+
+Epoch 044 training start.
+mean train loss : 13.3864, mean train mae : 13.8574
+mean valid loss : 13.8868, mean valid mae : 14.3323
+Epoch 044 training end, time : 6.4715
+
+Epoch 045 training start.
+mean train loss : 13.3813, mean train mae : 13.8522
+mean valid loss : 13.8900, mean valid mae : 14.3372
+Epoch 045 training end, time : 6.3053
+
+Epoch 046 training start.
+mean train loss : 13.3622, mean train mae : 13.8332
+mean valid loss : 13.8615, mean valid mae : 14.3059
+Epoch 046 training end, time : 6.4498
+
+Epoch 047 training start.
+mean train loss : 13.3568, mean train mae : 13.8273
+mean valid loss : 13.8462, mean valid mae : 14.2917
+Epoch 047 training end, time : 6.2008
+
+Epoch 048 training start.
+mean train loss : 13.3458, mean train mae : 13.8162
+mean valid loss : 13.8886, mean valid mae : 14.3324
+Epoch 048 training end, time : 6.1800
+
+Epoch 049 training start.
+mean train loss : 13.3299, mean train mae : 13.8003
+mean valid loss : 13.8404, mean valid mae : 14.2860
+Epoch 049 training end, time : 6.3082
+
+Epoch 050 training start.
+mean train loss : 13.3255, mean train mae : 13.7959
+mean valid loss : 13.8460, mean valid mae : 14.2910
+Epoch 050 training end, time : 6.3576
+
+Epoch 051 training start.
+mean train loss : 13.2501, mean train mae : 13.7201
+mean valid loss : 13.7939, mean valid mae : 14.2381
+Epoch 051 training end, time : 6.3050
+
+Epoch 052 training start.
+mean train loss : 13.2336, mean train mae : 13.7033
+mean valid loss : 13.8032, mean valid mae : 14.2474
+Epoch 052 training end, time : 6.2974
+
+Epoch 053 training start.
+mean train loss : 13.2329, mean train mae : 13.7024
+mean valid loss : 13.7916, mean valid mae : 14.2351
+Epoch 053 training end, time : 6.3660
+
+Epoch 054 training start.
+mean train loss : 13.2396, mean train mae : 13.7089
+mean valid loss : 13.7941, mean valid mae : 14.2380
+Epoch 054 training end, time : 6.4500
+
+Epoch 055 training start.
+mean train loss : 13.2419, mean train mae : 13.7113
+mean valid loss : 13.7946, mean valid mae : 14.2378
+Epoch 055 training end, time : 6.3980
+
+Epoch 056 training start.
+mean train loss : 13.2289, mean train mae : 13.6985
+mean valid loss : 13.7950, mean valid mae : 14.2389
+Epoch 056 training end, time : 6.2142
+
+Epoch 057 training start.
+mean train loss : 13.2325, mean train mae : 13.7019
+mean valid loss : 13.7892, mean valid mae : 14.2327
+Epoch 057 training end, time : 6.2907
+
+Epoch 058 training start.
+mean train loss : 13.2274, mean train mae : 13.6969
+mean valid loss : 13.7868, mean valid mae : 14.2302
+Epoch 058 training end, time : 6.1910
+
+Epoch 059 training start.
+mean train loss : 13.2228, mean train mae : 13.6922
+mean valid loss : 13.7892, mean valid mae : 14.2330
+Epoch 059 training end, time : 6.2816
+
+Epoch 060 training start.
+mean train loss : 13.2202, mean train mae : 13.6894
+mean valid loss : 13.7900, mean valid mae : 14.2337
+Epoch 060 training end, time : 6.2798
+
+Epoch 061 training start.
+mean train loss : 13.2206, mean train mae : 13.6900
+mean valid loss : 13.7971, mean valid mae : 14.2402
+Epoch 061 training end, time : 6.2848
+
+Epoch 062 training start.
+mean train loss : 13.2244, mean train mae : 13.6936
+mean valid loss : 13.7897, mean valid mae : 14.2333
+Epoch 062 training end, time : 6.3237
+
+Epoch 063 training start.
+mean train loss : 13.2266, mean train mae : 13.6958
+mean valid loss : 13.7905, mean valid mae : 14.2337
+Epoch 063 training end, time : 6.3174
+
+Epoch 064 training start.
+mean train loss : 13.2137, mean train mae : 13.6831
+mean valid loss : 13.7925, mean valid mae : 14.2360
+Epoch 064 training end, time : 6.2534
+
+Epoch 065 training start.
+mean train loss : 13.2257, mean train mae : 13.6950
+mean valid loss : 13.7924, mean valid mae : 14.2361
+Epoch 065 training end, time : 6.4036
+
+Epoch 066 training start.
+mean train loss : 13.2258, mean train mae : 13.6950
+mean valid loss : 13.7879, mean valid mae : 14.2311
+Epoch 066 training end, time : 6.1866
+
+Epoch 067 training start.
+mean train loss : 13.2134, mean train mae : 13.6826
+mean valid loss : 13.7860, mean valid mae : 14.2294
+Epoch 067 training end, time : 6.2678
+
+Epoch 068 training start.
+mean train loss : 13.2032, mean train mae : 13.6728
+mean valid loss : 13.7836, mean valid mae : 14.2269
+Epoch 068 training end, time : 6.2196
+
+Epoch 069 training start.
+mean train loss : 13.2070, mean train mae : 13.6764
+mean valid loss : 13.7927, mean valid mae : 14.2359
+Epoch 069 training end, time : 6.2207
+
+Epoch 070 training start.
+mean train loss : 13.2110, mean train mae : 13.6802
+mean valid loss : 13.7859, mean valid mae : 14.2291
+Epoch 070 training end, time : 6.3135
+
+Epoch 071 training start.
+mean train loss : 13.2010, mean train mae : 13.6697
+mean valid loss : 13.7819, mean valid mae : 14.2250
+Epoch 071 training end, time : 6.2126
+
+Epoch 072 training start.
+mean train loss : 13.2041, mean train mae : 13.6725
+mean valid loss : 13.7837, mean valid mae : 14.2267
+Epoch 072 training end, time : 6.2431
+
+Epoch 073 training start.
+mean train loss : 13.2034, mean train mae : 13.6724
+mean valid loss : 13.7831, mean valid mae : 14.2261
+Epoch 073 training end, time : 6.2151
+
+Epoch 074 training start.
+mean train loss : 13.2011, mean train mae : 13.6703
+mean valid loss : 13.7832, mean valid mae : 14.2264
+Epoch 074 training end, time : 6.3597
+
+Epoch 075 training start.
+mean train loss : 13.1962, mean train mae : 13.6651
+mean valid loss : 13.7831, mean valid mae : 14.2262
+Epoch 075 training end, time : 6.4735
+
+Epoch 076 training start.
+mean train loss : 13.2043, mean train mae : 13.6728
+mean valid loss : 13.7841, mean valid mae : 14.2271
+Epoch 076 training end, time : 6.4192
+
+Epoch 077 training start.
+mean train loss : 13.2008, mean train mae : 13.6698
+mean valid loss : 13.7832, mean valid mae : 14.2262
+Epoch 077 training end, time : 6.3821
+
+Epoch 078 training start.
+mean train loss : 13.2045, mean train mae : 13.6737
+mean valid loss : 13.7834, mean valid mae : 14.2265
+Epoch 078 training end, time : 6.3686
+
+Epoch 079 training start.
+mean train loss : 13.1962, mean train mae : 13.6653
+mean valid loss : 13.7822, mean valid mae : 14.2253
+Epoch 079 training end, time : 6.2239
+
+Epoch 080 training start.
+mean train loss : 13.2034, mean train mae : 13.6719
+mean valid loss : 13.7842, mean valid mae : 14.2272
+Epoch 080 training end, time : 6.1808
+
+Epoch 081 training start.
+mean train loss : 13.1931, mean train mae : 13.6621
+mean valid loss : 13.7834, mean valid mae : 14.2264
+Epoch 081 training end, time : 6.2063
+
+Epoch 082 training start.
+mean train loss : 13.1951, mean train mae : 13.6644
+mean valid loss : 13.7836, mean valid mae : 14.2266
+Epoch 082 training end, time : 6.2637
+
+Epoch 083 training start.
+mean train loss : 13.1909, mean train mae : 13.6599
+mean valid loss : 13.7836, mean valid mae : 14.2268
+Epoch 083 training end, time : 6.2209
+
+Epoch 084 training start.
+mean train loss : 13.1950, mean train mae : 13.6639
+mean valid loss : 13.7817, mean valid mae : 14.2247
+Epoch 084 training end, time : 6.2504
+
+Epoch 085 training start.
+mean train loss : 13.2035, mean train mae : 13.6724
+mean valid loss : 13.7825, mean valid mae : 14.2256
+Epoch 085 training end, time : 6.2152
+
+Epoch 086 training start.
+mean train loss : 13.2072, mean train mae : 13.6757
+mean valid loss : 13.7842, mean valid mae : 14.2273
+Epoch 086 training end, time : 6.2398
+
+Epoch 087 training start.
+mean train loss : 13.2038, mean train mae : 13.6727
+mean valid loss : 13.7833, mean valid mae : 14.2265
+Epoch 087 training end, time : 6.2107
+
+Epoch 088 training start.
+mean train loss : 13.2024, mean train mae : 13.6715
+mean valid loss : 13.7826, mean valid mae : 14.2258
+Epoch 088 training end, time : 6.2620
+
+Epoch 089 training start.
+mean train loss : 13.1941, mean train mae : 13.6629
+mean valid loss : 13.7834, mean valid mae : 14.2266
+Epoch 089 training end, time : 6.3828
+
+Epoch 090 training start.
+mean train loss : 13.2034, mean train mae : 13.6715
+mean valid loss : 13.7846, mean valid mae : 14.2276
+Epoch 090 training end, time : 6.3379
+
+Epoch 091 training start.
+mean train loss : 13.1904, mean train mae : 13.6595
+mean valid loss : 13.7820, mean valid mae : 14.2251
+Epoch 091 training end, time : 6.4154
+
+Epoch 092 training start.
+mean train loss : 13.1942, mean train mae : 13.6633
+mean valid loss : 13.7829, mean valid mae : 14.2260
+Epoch 092 training end, time : 6.2831
+
+Epoch 093 training start.
+mean train loss : 13.1992, mean train mae : 13.6682
+mean valid loss : 13.7837, mean valid mae : 14.2267
+Epoch 093 training end, time : 6.3101
+
+Epoch 094 training start.
+mean train loss : 13.2045, mean train mae : 13.6736
+mean valid loss : 13.7819, mean valid mae : 14.2250
+Epoch 094 training end, time : 6.2100
+
+Epoch 095 training start.
+mean train loss : 13.2011, mean train mae : 13.6702
+mean valid loss : 13.7828, mean valid mae : 14.2259
+Epoch 095 training end, time : 6.2013
+
+Epoch 096 training start.
+mean train loss : 13.1997, mean train mae : 13.6687
+mean valid loss : 13.7828, mean valid mae : 14.2259
+Epoch 096 training end, time : 6.2176
+
+Epoch 097 training start.
+mean train loss : 13.2011, mean train mae : 13.6701
+mean valid loss : 13.7810, mean valid mae : 14.2241
+Epoch 097 training end, time : 6.2314
+
+Epoch 098 training start.
+mean train loss : 13.1970, mean train mae : 13.6659
+mean valid loss : 13.7806, mean valid mae : 14.2238
+Epoch 098 training end, time : 6.2134
+
+Epoch 099 training start.
+mean train loss : 13.1941, mean train mae : 13.6629
+mean valid loss : 13.7841, mean valid mae : 14.2272
+Epoch 099 training end, time : 6.2937
+
+Epoch 100 training start.
+mean train loss : 13.1964, mean train mae : 13.6649
+mean valid loss : 13.7825, mean valid mae : 14.2255
+Epoch 100 training end, time : 6.4641
+
+Epoch 101 training start.
+mean train loss : 13.2036, mean train mae : 13.6722
+mean valid loss : 13.7820, mean valid mae : 14.2251
+Epoch 101 training end, time : 6.3973
+
+Epoch 102 training start.
+mean train loss : 13.2079, mean train mae : 13.6768
+mean valid loss : 13.7826, mean valid mae : 14.2256
+Epoch 102 training end, time : 6.3454
+
+Epoch 103 training start.
+mean train loss : 13.1925, mean train mae : 13.6613
+mean valid loss : 13.7845, mean valid mae : 14.2275
+Epoch 103 training end, time : 6.2488
+
+Epoch 104 training start.
+mean train loss : 13.1940, mean train mae : 13.6629
+mean valid loss : 13.7837, mean valid mae : 14.2267
+Epoch 104 training end, time : 6.2456
+
+Epoch 105 training start.
+mean train loss : 13.1989, mean train mae : 13.6678
+mean valid loss : 13.7827, mean valid mae : 14.2257
+Epoch 105 training end, time : 6.2499
+
+Epoch 106 training start.
+mean train loss : 13.1925, mean train mae : 13.6615
+mean valid loss : 13.7833, mean valid mae : 14.2263
+Epoch 106 training end, time : 6.2751
+
+Epoch 107 training start.
+mean train loss : 13.1957, mean train mae : 13.6646
+mean valid loss : 13.7817, mean valid mae : 14.2248
+Epoch 107 training end, time : 6.3078
+
+Epoch 108 training start.
+mean train loss : 13.1907, mean train mae : 13.6597
+mean valid loss : 13.7828, mean valid mae : 14.2257
+Epoch 108 training end, time : 6.2837
+
+Epoch 109 training start.
+mean train loss : 13.1858, mean train mae : 13.6547
+mean valid loss : 13.7815, mean valid mae : 14.2246
+Epoch 109 training end, time : 6.3292
+
+Epoch 110 training start.
+mean train loss : 13.1947, mean train mae : 13.6638
+mean valid loss : 13.7824, mean valid mae : 14.2255
+Epoch 110 training end, time : 6.3506
+
+Epoch 111 training start.
+mean train loss : 13.2010, mean train mae : 13.6697
+mean valid loss : 13.7824, mean valid mae : 14.2255
+Epoch 111 training end, time : 6.3299
+
+Epoch 112 training start.
+mean train loss : 13.1841, mean train mae : 13.6532
+mean valid loss : 13.7807, mean valid mae : 14.2237
+Epoch 112 training end, time : 6.3487
+
+Epoch 113 training start.
+mean train loss : 13.1983, mean train mae : 13.6672
+mean valid loss : 13.7810, mean valid mae : 14.2239
+Epoch 113 training end, time : 6.3885
+
+Epoch 114 training start.
+mean train loss : 13.1950, mean train mae : 13.6637
+mean valid loss : 13.7837, mean valid mae : 14.2264
+Epoch 114 training end, time : 6.3327
+
+Epoch 115 training start.
+mean train loss : 13.1885, mean train mae : 13.6577
+mean valid loss : 13.7817, mean valid mae : 14.2247
+Epoch 115 training end, time : 6.3039
+
+Epoch 116 training start.
+mean train loss : 13.1863, mean train mae : 13.6554
+mean valid loss : 13.7811, mean valid mae : 14.2241
+Epoch 116 training end, time : 6.3952
+
+Epoch 117 training start.
+mean train loss : 13.1882, mean train mae : 13.6573
+mean valid loss : 13.7806, mean valid mae : 14.2236
+Epoch 117 training end, time : 6.2039
+
+Epoch 118 training start.
+mean train loss : 13.1862, mean train mae : 13.6554
+mean valid loss : 13.7830, mean valid mae : 14.2258
+Epoch 118 training end, time : 6.2103
+
+Epoch 119 training start.
+mean train loss : 13.1815, mean train mae : 13.6505
+mean valid loss : 13.7810, mean valid mae : 14.2240
+Epoch 119 training end, time : 6.2785
+
+Epoch 120 training start.
+mean train loss : 13.1943, mean train mae : 13.6631
+mean valid loss : 13.7810, mean valid mae : 14.2241
+Epoch 120 training end, time : 6.2950
+
+Epoch 121 training start.
+mean train loss : 13.1897, mean train mae : 13.6581
+mean valid loss : 13.7792, mean valid mae : 14.2223
+Epoch 121 training end, time : 6.2575
+
+Epoch 122 training start.
+mean train loss : 13.1917, mean train mae : 13.6598
+mean valid loss : 13.7817, mean valid mae : 14.2246
+Epoch 122 training end, time : 6.2517
+
+Epoch 123 training start.
+mean train loss : 13.1917, mean train mae : 13.6606
+mean valid loss : 13.7815, mean valid mae : 14.2247
+Epoch 123 training end, time : 6.2070
+
+Epoch 124 training start.
+mean train loss : 13.1859, mean train mae : 13.6549
+mean valid loss : 13.7817, mean valid mae : 14.2247
+Epoch 124 training end, time : 6.2000
+
+Epoch 125 training start.
+mean train loss : 13.1943, mean train mae : 13.6630
+mean valid loss : 13.7805, mean valid mae : 14.2236
+Epoch 125 training end, time : 6.3143
+
+Epoch 126 training start.
+mean train loss : 13.1865, mean train mae : 13.6556
+mean valid loss : 13.7815, mean valid mae : 14.2245
+Epoch 126 training end, time : 6.2333
+
+Epoch 127 training start.
+mean train loss : 13.1881, mean train mae : 13.6572
+mean valid loss : 13.7815, mean valid mae : 14.2245
+Epoch 127 training end, time : 6.4116
+
+Epoch 128 training start.
+mean train loss : 13.1829, mean train mae : 13.6519
+mean valid loss : 13.7809, mean valid mae : 14.2240
+Epoch 128 training end, time : 6.4297
+
+Epoch 129 training start.
+mean train loss : 13.1915, mean train mae : 13.6603
+mean valid loss : 13.7814, mean valid mae : 14.2243
+Epoch 129 training end, time : 6.3927
+
+Epoch 130 training start.
+mean train loss : 13.1821, mean train mae : 13.6510
+mean valid loss : 13.7817, mean valid mae : 14.2247
+Epoch 130 training end, time : 6.4431
+
+Epoch 131 training start.
+mean train loss : 13.1922, mean train mae : 13.6610
+mean valid loss : 13.7818, mean valid mae : 14.2247
+Epoch 131 training end, time : 6.2582
+
+Epoch 132 training start.
+mean train loss : 13.1954, mean train mae : 13.6641
+mean valid loss : 13.7811, mean valid mae : 14.2240
+Epoch 132 training end, time : 6.3032
+
+Epoch 133 training start.
+mean train loss : 13.1916, mean train mae : 13.6605
+mean valid loss : 13.7811, mean valid mae : 14.2240
+Epoch 133 training end, time : 6.3069
+
+Epoch 134 training start.
+mean train loss : 13.1876, mean train mae : 13.6564
+mean valid loss : 13.7803, mean valid mae : 14.2234
+Epoch 134 training end, time : 6.1458
+
+Epoch 135 training start.
+mean train loss : 13.1905, mean train mae : 13.6595
+mean valid loss : 13.7808, mean valid mae : 14.2237
+Epoch 135 training end, time : 6.2911
+
+Epoch 136 training start.
+mean train loss : 13.2063, mean train mae : 13.6751
+mean valid loss : 13.7823, mean valid mae : 14.2252
+Epoch 136 training end, time : 6.2983
+
+Epoch 137 training start.
+mean train loss : 13.1918, mean train mae : 13.6603
+mean valid loss : 13.7802, mean valid mae : 14.2232
+Epoch 137 training end, time : 6.1643
+
+Epoch 138 training start.
+mean train loss : 13.1914, mean train mae : 13.6595
+mean valid loss : 13.7804, mean valid mae : 14.2235
+Epoch 138 training end, time : 6.2317
+
+Epoch 139 training start.
+mean train loss : 13.1941, mean train mae : 13.6630
+mean valid loss : 13.7814, mean valid mae : 14.2243
+Epoch 139 training end, time : 6.2576
+
+Epoch 140 training start.
+mean train loss : 13.1879, mean train mae : 13.6569
+mean valid loss : 13.7814, mean valid mae : 14.2243
+Epoch 140 training end, time : 6.2442
+
+Epoch 141 training start.
+mean train loss : 13.1913, mean train mae : 13.6602
+mean valid loss : 13.7812, mean valid mae : 14.2240
+Epoch 141 training end, time : 6.2644
+Early Stop at epoch 141.
+Best loss on epoch 121, with path [../garage/PEMS08/pems08_seed_595_14.22.pth]
+Mean test loss : 13.4599, MAE : 13.9479
+End training on 1768627586.2296, total time : 890.2564, seed : 595
+
+
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1768820360.9924, seed : 595
+
+Epoch 001 training start.
+mean train loss : 26.9975, mean train mae : 27.4731
+mean valid loss : 20.6748, mean valid mae : 21.1453
+Epoch 001 training end, time : 14.4338
+
+Epoch 002 training start.
+mean train loss : 19.1422, mean train mae : 19.6233
+mean valid loss : 18.9923, mean valid mae : 19.4641
+Epoch 002 training end, time : 13.8023
+
+Epoch 003 training start.
+mean train loss : 17.8961, mean train mae : 18.3765
+mean valid loss : 17.8560, mean valid mae : 18.3183
+Epoch 003 training end, time : 13.8851
+
+Epoch 004 training start.
+mean train loss : 17.1565, mean train mae : 17.6373
+mean valid loss : 17.1960, mean valid mae : 17.6608
+Epoch 004 training end, time : 13.8158
+
+Epoch 005 training start.
+mean train loss : 16.8934, mean train mae : 17.3734
+mean valid loss : 17.6621, mean valid mae : 18.1323
+Epoch 005 training end, time : 13.7045
+
+Epoch 006 training start.
+mean train loss : 16.6050, mean train mae : 17.0858
+mean valid loss : 16.7496, mean valid mae : 17.2187
+Epoch 006 training end, time : 13.7194
+
+Epoch 007 training start.
+mean train loss : 16.3690, mean train mae : 16.8488
+mean valid loss : 16.4903, mean valid mae : 16.9470
+Epoch 007 training end, time : 13.7255
+
+Epoch 008 training start.
+mean train loss : 16.0850, mean train mae : 16.5649
+mean valid loss : 16.2139, mean valid mae : 16.6763
+Epoch 008 training end, time : 13.7070
+
+Epoch 009 training start.
+mean train loss : 15.8988, mean train mae : 16.3785
+mean valid loss : 15.7348, mean valid mae : 16.1926
+Epoch 009 training end, time : 13.7600
+
+Epoch 010 training start.
+mean train loss : 15.6631, mean train mae : 16.1417
+mean valid loss : 15.3252, mean valid mae : 15.7858
+Epoch 010 training end, time : 13.7732
+
+Epoch 011 training start.
+mean train loss : 15.4354, mean train mae : 15.9128
+mean valid loss : 15.7566, mean valid mae : 16.2038
+Epoch 011 training end, time : 13.8025
+
+Epoch 012 training start.
+mean train loss : 15.1441, mean train mae : 15.6207
+mean valid loss : 14.9964, mean valid mae : 15.4543
+Epoch 012 training end, time : 13.7874
+
+Epoch 013 training start.
+mean train loss : 15.0660, mean train mae : 15.5428
+mean valid loss : 15.0270, mean valid mae : 15.4849
+Epoch 013 training end, time : 13.7364
+
+Epoch 014 training start.
+mean train loss : 14.9135, mean train mae : 15.3892
+mean valid loss : 14.9287, mean valid mae : 15.3861
+Epoch 014 training end, time : 13.8171
+
+Epoch 015 training start.
+mean train loss : 14.7050, mean train mae : 15.1807
+mean valid loss : 15.0630, mean valid mae : 15.5153
+Epoch 015 training end, time : 13.8060
+
+Epoch 016 training start.
+mean train loss : 14.5597, mean train mae : 15.0348
+mean valid loss : 14.7320, mean valid mae : 15.1887
+Epoch 016 training end, time : 13.7789
+
+Epoch 017 training start.
+mean train loss : 14.5494, mean train mae : 15.0234
+mean valid loss : 15.0443, mean valid mae : 15.4934
+Epoch 017 training end, time : 13.7966
+
+Epoch 018 training start.
+mean train loss : 14.5126, mean train mae : 14.9873
+mean valid loss : 14.3962, mean valid mae : 14.8486
+Epoch 018 training end, time : 13.8682
+
+Epoch 019 training start.
+mean train loss : 14.1708, mean train mae : 14.6456
+mean valid loss : 14.2922, mean valid mae : 14.7429
+Epoch 019 training end, time : 13.8927
+
+Epoch 020 training start.
+mean train loss : 14.2357, mean train mae : 14.7098
+mean valid loss : 14.2725, mean valid mae : 14.7237
+Epoch 020 training end, time : 13.7098
+
+Epoch 021 training start.
+mean train loss : 14.1170, mean train mae : 14.5907
+mean valid loss : 14.3204, mean valid mae : 14.7691
+Epoch 021 training end, time : 13.6749
+
+Epoch 022 training start.
+mean train loss : 14.0619, mean train mae : 14.5357
+mean valid loss : 14.6947, mean valid mae : 15.1410
+Epoch 022 training end, time : 13.7123
+
+Epoch 023 training start.
+mean train loss : 13.9038, mean train mae : 14.3774
+mean valid loss : 14.1592, mean valid mae : 14.6115
+Epoch 023 training end, time : 13.6768
+
+Epoch 024 training start.
+mean train loss : 13.8362, mean train mae : 14.3099
+mean valid loss : 14.1408, mean valid mae : 14.5915
+Epoch 024 training end, time : 13.6604
+
+Epoch 025 training start.
+mean train loss : 13.6850, mean train mae : 14.1576
+mean valid loss : 14.0919, mean valid mae : 14.5351
+Epoch 025 training end, time : 13.7082
+
+Epoch 026 training start.
+mean train loss : 13.7175, mean train mae : 14.1905
+mean valid loss : 14.2997, mean valid mae : 14.7408
+Epoch 026 training end, time : 13.6822
+
+Epoch 027 training start.
+mean train loss : 13.6456, mean train mae : 14.1170
+mean valid loss : 14.0338, mean valid mae : 14.4790
+Epoch 027 training end, time : 13.8320
+
+Epoch 028 training start.
+mean train loss : 13.5178, mean train mae : 13.9899
+mean valid loss : 14.0783, mean valid mae : 14.5269
+Epoch 028 training end, time : 13.8440
+
+Epoch 029 training start.
+mean train loss : 13.5133, mean train mae : 13.9847
+mean valid loss : 14.1649, mean valid mae : 14.6110
+Epoch 029 training end, time : 13.8267
+
+Epoch 030 training start.
+mean train loss : 13.5082, mean train mae : 13.9795
+mean valid loss : 14.0845, mean valid mae : 14.5319
+Epoch 030 training end, time : 13.8002
+
+Epoch 031 training start.
+mean train loss : 12.9801, mean train mae : 13.4475
+mean valid loss : 13.4772, mean valid mae : 13.9170
+Epoch 031 training end, time : 13.7703
+
+Epoch 032 training start.
+mean train loss : 12.8272, mean train mae : 13.2926
+mean valid loss : 13.4675, mean valid mae : 13.9063
+Epoch 032 training end, time : 13.7568
+
+Epoch 033 training start.
+mean train loss : 12.7840, mean train mae : 13.2488
+mean valid loss : 13.4453, mean valid mae : 13.8829
+Epoch 033 training end, time : 13.7449
+
+Epoch 034 training start.
+mean train loss : 12.7581, mean train mae : 13.2216
+mean valid loss : 13.4287, mean valid mae : 13.8648
+Epoch 034 training end, time : 13.7716
+
+Epoch 035 training start.
+mean train loss : 12.7365, mean train mae : 13.2003
+mean valid loss : 13.4448, mean valid mae : 13.8810
+Epoch 035 training end, time : 13.7569
+
+Epoch 036 training start.
+mean train loss : 12.7129, mean train mae : 13.1763
+mean valid loss : 13.4206, mean valid mae : 13.8564
+Epoch 036 training end, time : 13.8945
+
+Epoch 037 training start.
+mean train loss : 12.6931, mean train mae : 13.1563
+mean valid loss : 13.4475, mean valid mae : 13.8835
+Epoch 037 training end, time : 13.8176
+
+Epoch 038 training start.
+mean train loss : 12.6907, mean train mae : 13.1537
+mean valid loss : 13.4146, mean valid mae : 13.8502
+Epoch 038 training end, time : 13.7351
+
+Epoch 039 training start.
+mean train loss : 12.6680, mean train mae : 13.1309
+mean valid loss : 13.4057, mean valid mae : 13.8413
+Epoch 039 training end, time : 13.8579
+
+Epoch 040 training start.
+mean train loss : 12.6610, mean train mae : 13.1233
+mean valid loss : 13.4186, mean valid mae : 13.8532
+Epoch 040 training end, time : 13.7817
+
+Epoch 041 training start.
+mean train loss : 12.6322, mean train mae : 13.0949
+mean valid loss : 13.4106, mean valid mae : 13.8462
+Epoch 041 training end, time : 13.6645
+
+Epoch 042 training start.
+mean train loss : 12.6208, mean train mae : 13.0826
+mean valid loss : 13.4081, mean valid mae : 13.8444
+Epoch 042 training end, time : 13.6748
+
+Epoch 043 training start.
+mean train loss : 12.6144, mean train mae : 13.0766
+mean valid loss : 13.3992, mean valid mae : 13.8342
+Epoch 043 training end, time : 13.7286
+
+Epoch 044 training start.
+mean train loss : 12.6013, mean train mae : 13.0634
+mean valid loss : 13.4168, mean valid mae : 13.8509
+Epoch 044 training end, time : 13.7128
+
+Epoch 045 training start.
+mean train loss : 12.5746, mean train mae : 13.0367
+mean valid loss : 13.3990, mean valid mae : 13.8339
+Epoch 045 training end, time : 13.6721
+
+Epoch 046 training start.
+mean train loss : 12.5667, mean train mae : 13.0288
+mean valid loss : 13.4028, mean valid mae : 13.8370
+Epoch 046 training end, time : 13.7083
+
+Epoch 047 training start.
+mean train loss : 12.5585, mean train mae : 13.0199
+mean valid loss : 13.4125, mean valid mae : 13.8466
+Epoch 047 training end, time : 13.7113
+
+Epoch 048 training start.
+mean train loss : 12.5512, mean train mae : 13.0128
+mean valid loss : 13.4235, mean valid mae : 13.8560
+Epoch 048 training end, time : 13.6801
+
+Epoch 049 training start.
+mean train loss : 12.5395, mean train mae : 13.0012
+mean valid loss : 13.4219, mean valid mae : 13.8552
+Epoch 049 training end, time : 13.6741
+
+Epoch 050 training start.
+mean train loss : 12.5150, mean train mae : 12.9764
+mean valid loss : 13.4066, mean valid mae : 13.8394
+Epoch 050 training end, time : 13.7923
+
+Epoch 051 training start.
+mean train loss : 12.4429, mean train mae : 12.9026
+mean valid loss : 13.3694, mean valid mae : 13.7995
+Epoch 051 training end, time : 13.6942
+
+Epoch 052 training start.
+mean train loss : 12.4386, mean train mae : 12.8975
+mean valid loss : 13.3654, mean valid mae : 13.7948
+Epoch 052 training end, time : 13.7558
+
+Epoch 053 training start.
+mean train loss : 12.4377, mean train mae : 12.8962
+mean valid loss : 13.3658, mean valid mae : 13.7948
+Epoch 053 training end, time : 13.7557
+
+Epoch 054 training start.
+mean train loss : 12.4361, mean train mae : 12.8946
+mean valid loss : 13.3705, mean valid mae : 13.7998
+Epoch 054 training end, time : 13.7319
+
+Epoch 055 training start.
+mean train loss : 12.4362, mean train mae : 12.8950
+mean valid loss : 13.3668, mean valid mae : 13.7956
+Epoch 055 training end, time : 13.5956
+
+Epoch 056 training start.
+mean train loss : 12.4268, mean train mae : 12.8856
+mean valid loss : 13.3683, mean valid mae : 13.7974
+Epoch 056 training end, time : 13.6359
+
+Epoch 057 training start.
+mean train loss : 12.4288, mean train mae : 12.8875
+mean valid loss : 13.3628, mean valid mae : 13.7918
+Epoch 057 training end, time : 13.6399
+
+Epoch 058 training start.
+mean train loss : 12.4191, mean train mae : 12.8778
+mean valid loss : 13.3709, mean valid mae : 13.7996
+Epoch 058 training end, time : 13.7269
+
+Epoch 059 training start.
+mean train loss : 12.4163, mean train mae : 12.8752
+mean valid loss : 13.3747, mean valid mae : 13.8038
+Epoch 059 training end, time : 13.8031
+
+Epoch 060 training start.
+mean train loss : 12.4200, mean train mae : 12.8782
+mean valid loss : 13.3614, mean valid mae : 13.7904
+Epoch 060 training end, time : 13.7408
+
+Epoch 061 training start.
+mean train loss : 12.4218, mean train mae : 12.8803
+mean valid loss : 13.3796, mean valid mae : 13.8082
+Epoch 061 training end, time : 13.6593
+
+Epoch 062 training start.
+mean train loss : 12.4146, mean train mae : 12.8733
+mean valid loss : 13.3859, mean valid mae : 13.8143
+Epoch 062 training end, time : 13.7298
+
+Epoch 063 training start.
+mean train loss : 12.4072, mean train mae : 12.8660
+mean valid loss : 13.3764, mean valid mae : 13.8051
+Epoch 063 training end, time : 13.7661
+
+Epoch 064 training start.
+mean train loss : 12.4151, mean train mae : 12.8735
+mean valid loss : 13.3653, mean valid mae : 13.7942
+Epoch 064 training end, time : 13.7615
+
+Epoch 065 training start.
+mean train loss : 12.4093, mean train mae : 12.8677
+mean valid loss : 13.3819, mean valid mae : 13.8103
+Epoch 065 training end, time : 13.7137
+
+Epoch 066 training start.
+mean train loss : 12.4070, mean train mae : 12.8654
+mean valid loss : 13.3672, mean valid mae : 13.7957
+Epoch 066 training end, time : 13.7615
+
+Epoch 067 training start.
+mean train loss : 12.4022, mean train mae : 12.8608
+mean valid loss : 13.3732, mean valid mae : 13.8013
+Epoch 067 training end, time : 13.8723
+
+Epoch 068 training start.
+mean train loss : 12.4106, mean train mae : 12.8692
+mean valid loss : 13.3772, mean valid mae : 13.8060
+Epoch 068 training end, time : 13.6399
+
+Epoch 069 training start.
+mean train loss : 12.4134, mean train mae : 12.8712
+mean valid loss : 13.3753, mean valid mae : 13.8035
+Epoch 069 training end, time : 13.7614
+
+Epoch 070 training start.
+mean train loss : 12.4074, mean train mae : 12.8655
+mean valid loss : 13.3710, mean valid mae : 13.7994
+Epoch 070 training end, time : 13.7147
+
+Epoch 071 training start.
+mean train loss : 12.3993, mean train mae : 12.8575
+mean valid loss : 13.3716, mean valid mae : 13.7996
+Epoch 071 training end, time : 13.7899
+
+Epoch 072 training start.
+mean train loss : 12.3922, mean train mae : 12.8502
+mean valid loss : 13.3705, mean valid mae : 13.7984
+Epoch 072 training end, time : 13.6738
+
+Epoch 073 training start.
+mean train loss : 12.4015, mean train mae : 12.8593
+mean valid loss : 13.3733, mean valid mae : 13.8012
+Epoch 073 training end, time : 13.7397
+
+Epoch 074 training start.
+mean train loss : 12.3989, mean train mae : 12.8560
+mean valid loss : 13.3702, mean valid mae : 13.7981
+Epoch 074 training end, time : 13.7412
+
+Epoch 075 training start.
+mean train loss : 12.3980, mean train mae : 12.8556
+mean valid loss : 13.3706, mean valid mae : 13.7985
+Epoch 075 training end, time : 13.7260
+
+Epoch 076 training start.
+mean train loss : 12.3913, mean train mae : 12.8490
+mean valid loss : 13.3710, mean valid mae : 13.7989
+Epoch 076 training end, time : 13.7439
+
+Epoch 077 training start.
+mean train loss : 12.3983, mean train mae : 12.8562
+mean valid loss : 13.3716, mean valid mae : 13.7994
+Epoch 077 training end, time : 13.7865
+
+Epoch 078 training start.
+mean train loss : 12.3943, mean train mae : 12.8524
+mean valid loss : 13.3713, mean valid mae : 13.7992
+Epoch 078 training end, time : 13.7730
+
+Epoch 079 training start.
+mean train loss : 12.3810, mean train mae : 12.8392
+mean valid loss : 13.3689, mean valid mae : 13.7967
+Epoch 079 training end, time : 13.8113
+
+Epoch 080 training start.
+mean train loss : 12.3933, mean train mae : 12.8513
+mean valid loss : 13.3708, mean valid mae : 13.7987
+Epoch 080 training end, time : 13.7155
+Early Stop at epoch 080.
+Best loss on epoch 60, with path [../garage/PEMS08/pems08_seed_595_13.79.pth]
+Mean test loss : 13.1265, MAE : 13.6015
+End training on 1768821464.9797, total time : 1103.9873, seed : 595
+
+
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1768836919.6073, seed : 595
+
+Epoch 001 training start.
+====================config file====================
+[file]
+data_path  :  ../data/PEMS08
+data_name  :  data.npz
+save_path  :  ../garage/PEMS08/pems08
+save_img_path  :  ../img/PEMS08/pems08
+log  :  ../log/PEMS08.log
+[data]
+batch_size  :  64
+input_len  :  12
+output_len  :  12
+train_ratio  :  0.6
+val_ratio  :  0.2
+time_of_day  :  288
+feature_num  :  2
+[train]
+learning_rate  :  1e-3
+weight_decay  :  1e-4
+milestones  :  30,50,70
+lr_decay  :  0.1
+max_epoch  :  200
+max_early_stop  :  15
+[param]
+node_num  :  170
+n_hid  :  256
+n_emb  :  64
+layers  :  1
+dropout  :  0.005
+head_num  :  1
+====================config end=====================
+
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1771647557.2363, seed : 595
+
+Epoch 001 training start.
+====================config file====================
+[file]
+data_path  :  ../data/PEMS08
+data_name  :  data.npz
+save_path  :  ../garage/PEMS08/pems08
+save_img_path  :  ../img/PEMS08/pems08
+log  :  ../log/PEMS08.log
+[data]
+batch_size  :  64
+input_len  :  12
+output_len  :  12
+train_ratio  :  0.6
+val_ratio  :  0.2
+time_of_day  :  288
+feature_num  :  2
+[train]
+learning_rate  :  1e-3
+weight_decay  :  1e-4
+milestones  :  30,50,70
+lr_decay  :  0.1
+max_epoch  :  200
+max_early_stop  :  15
+[param]
+node_num  :  170
+n_hid  :  256
+n_emb  :  64
+layers  :  1
+dropout  :  0.005
+head_num  :  1
+====================config end=====================
+
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1773331414.3085, seed : 595
+
+Epoch 001 training start.
+====================config file====================
+[file]
+data_path  :  ../data/PEMS08
+data_name  :  data.npz
+save_path  :  ../garage/PEMS08/pems08
+save_img_path  :  ../img/PEMS08/pems08
+log  :  ../log/PEMS08.log
+[data]
+batch_size  :  64
+input_len  :  12
+output_len  :  12
+train_ratio  :  0.6
+val_ratio  :  0.2
+time_of_day  :  288
+feature_num  :  2
+[train]
+learning_rate  :  2e-3
+weight_decay  :  1e-4
+milestones  :  1,35,40
+lr_decay  :  0.5
+max_epoch  :  200
+max_early_stop  :  40
+[param]
+node_num  :  170
+n_hid  :  192
+n_emb  :  192
+layers  :  1
+dropout  :  0.05
+head_num  :  1
+====================config end=====================
+
+Trainset:	x-(10700, 12, 170, 3)	y-(10700, 12, 170, 1)
+Valset:  	x-(3567, 12, 170, 3)  	y-(3567, 12, 170, 1)
+Testset:	x-(3566, 12, 170, 3)	y-(3566, 12, 170, 1)
+
+Start training on 1773332668.2164, seed : 595
+
+Epoch 001 training start.
+mean train mae : 25.0057
+mean valid mae : 19.5722
+Epoch 001 training end, time : 5.2042
+(current best)
+
+Epoch 002 training start.
+mean train mae : 18.1530
+mean valid mae : 17.5191
+Epoch 002 training end, time : 5.2836
+(current best)
+
+Epoch 003 training start.
+mean train mae : 17.6355
+mean valid mae : 17.2607
+Epoch 003 training end, time : 5.4838
+(current best)
+
+Epoch 004 training start.
+mean train mae : 17.3644
+mean valid mae : 16.8044
+Epoch 004 training end, time : 5.2065
+(current best)
+
+Epoch 005 training start.
+mean train mae : 17.0441
+mean valid mae : 17.0300
+Epoch 005 training end, time : 5.0563
+
+Epoch 006 training start.
+mean train mae : 16.7268
+mean valid mae : 16.2196
+Epoch 006 training end, time : 5.9103
+(current best)
+
+Epoch 007 training start.
+mean train mae : 16.5387
+mean valid mae : 15.8382
+Epoch 007 training end, time : 4.9278
+(current best)
+
+Epoch 008 training start.
+mean train mae : 16.2717
+mean valid mae : 15.6991
+Epoch 008 training end, time : 5.3801
+(current best)
+
+Epoch 009 training start.
+mean train mae : 16.0912
+mean valid mae : 15.6245
+Epoch 009 training end, time : 5.1747
+(current best)
+
+Epoch 010 training start.
+mean train mae : 15.8479
+mean valid mae : 15.3981
+Epoch 010 training end, time : 5.2769
+(current best)
+
+Epoch 011 training start.
+mean train mae : 15.6655
+mean valid mae : 15.4168
+Epoch 011 training end, time : 5.4994
+
+Epoch 012 training start.
+mean train mae : 15.5738
+mean valid mae : 15.3858
+Epoch 012 training end, time : 5.8836
+(current best)
+Mean test MAE : 15.0603
+MAE :  3 : 14.0723, 6 : 15.0437, 12 : 17.0628, avg : 15.0816
+
+Epoch 013 training start.
+mean train mae : 15.4648
+mean valid mae : 14.9898
+Epoch 013 training end, time : 5.4482
+(current best)
+Mean test MAE : 14.7253
+MAE :  3 : 13.8669, 6 : 14.7467, 12 : 16.1874, avg : 14.7480
+
+Epoch 014 training start.
+mean train mae : 15.3572
+mean valid mae : 15.1411
+Epoch 014 training end, time : 5.5085
+
+Epoch 015 training start.
+mean train mae : 15.2527
+mean valid mae : 14.7807
+Epoch 015 training end, time : 5.5541
+(current best)
+Mean test MAE : 14.5223
+MAE :  3 : 13.5868, 6 : 14.4713, 12 : 16.0966, avg : 14.5441
+
+Epoch 016 training start.
+mean train mae : 15.1895
+mean valid mae : 15.0678
+Epoch 016 training end, time : 4.8378
+
+Epoch 017 training start.
+mean train mae : 15.1757
+mean valid mae : 14.9385
+Epoch 017 training end, time : 6.0023
+
+Epoch 018 training start.
+mean train mae : 15.0589
+mean valid mae : 14.6204
+Epoch 018 training end, time : 5.3639
+(current best)
+Mean test MAE : 14.4171
+MAE :  3 : 13.5110, 6 : 14.3762, 12 : 15.9573, avg : 14.4371
+
+Epoch 019 training start.
+mean train mae : 15.0222
+mean valid mae : 15.0037
+Epoch 019 training end, time : 5.2135
+
+Epoch 020 training start.
+mean train mae : 14.9596
+mean valid mae : 14.6882
+Epoch 020 training end, time : 5.0930
+
+Epoch 021 training start.
+mean train mae : 14.8617
+mean valid mae : 14.6313
+Epoch 021 training end, time : 5.0223
+
+Epoch 022 training start.
+mean train mae : 14.8245
+mean valid mae : 14.5738
+Epoch 022 training end, time : 5.7662
+(current best)
+Mean test MAE : 14.3560
+MAE :  3 : 13.5544, 6 : 14.4024, 12 : 15.7232, avg : 14.3774
+
+Epoch 023 training start.
+mean train mae : 14.7980
+mean valid mae : 14.4877
+Epoch 023 training end, time : 5.4571
+(current best)
+Mean test MAE : 14.2684
+MAE :  3 : 13.4517, 6 : 14.2563, 12 : 15.7839, avg : 14.2908
+
+Epoch 024 training start.
+mean train mae : 14.7237
+mean valid mae : 14.3759
+Epoch 024 training end, time : 5.2552
+(current best)
+Mean test MAE : 14.2013
+MAE :  3 : 13.3767, 6 : 14.3043, 12 : 15.4443, avg : 14.2226
+
+Epoch 025 training start.
+mean train mae : 14.6663
+mean valid mae : 14.5342
+Epoch 025 training end, time : 5.3770
+
+Epoch 026 training start.
+mean train mae : 14.6002
+mean valid mae : 14.5779
+Epoch 026 training end, time : 5.0891
+
+Epoch 027 training start.
+mean train mae : 14.5437
+mean valid mae : 14.3766
+Epoch 027 training end, time : 5.1799
+
+Epoch 028 training start.
+mean train mae : 14.5663
+mean valid mae : 14.3438
+Epoch 028 training end, time : 5.5558
+(current best)
+Mean test MAE : 14.1508
+MAE :  3 : 13.2952, 6 : 14.1709, 12 : 15.5016, avg : 14.1721
+
+Epoch 029 training start.
+mean train mae : 14.4926
+mean valid mae : 14.4606
+Epoch 029 training end, time : 5.6526
+
+Epoch 030 training start.
+mean train mae : 14.4860
+mean valid mae : 14.2986
+Epoch 030 training end, time : 5.1190
+(current best)
+Mean test MAE : 14.1250
+MAE :  3 : 13.2166, 6 : 14.1238, 12 : 15.4708, avg : 14.1455
+
+Epoch 031 training start.
+mean train mae : 14.4160
+mean valid mae : 14.5487
+Epoch 031 training end, time : 5.0064
+
+Epoch 032 training start.
+mean train mae : 14.3874
+mean valid mae : 14.3237
+Epoch 032 training end, time : 5.1576
+
+Epoch 033 training start.
+mean train mae : 14.3258
+mean valid mae : 14.3102
+Epoch 033 training end, time : 5.6648
+
+Epoch 034 training start.
+mean train mae : 14.3504
+mean valid mae : 14.1354
+Epoch 034 training end, time : 4.8567
+(current best)
+Mean test MAE : 13.9563
+MAE :  3 : 13.1087, 6 : 14.0088, 12 : 15.1549, avg : 13.9769
+
+Epoch 035 training start.
+mean train mae : 14.2842
+mean valid mae : 14.1621
+Epoch 035 training end, time : 5.9795
+
+Epoch 036 training start.
+mean train mae : 14.1197
+mean valid mae : 13.9746
+Epoch 036 training end, time : 5.5725
+(current best)
+Mean test MAE : 13.8489
+MAE :  3 : 13.0197, 6 : 13.8860, 12 : 15.1073, avg : 13.8688
+
+Epoch 037 training start.
+mean train mae : 14.0623
+mean valid mae : 14.0105
+Epoch 037 training end, time : 5.2499
+
+Epoch 038 training start.
+mean train mae : 14.0304
+mean valid mae : 14.0762
+Epoch 038 training end, time : 5.2067
+
+Epoch 039 training start.
+mean train mae : 14.0430
+mean valid mae : 14.0554
+Epoch 039 training end, time : 5.7716
+
+Epoch 040 training start.
+mean train mae : 14.0079
+mean valid mae : 13.9174
+Epoch 040 training end, time : 5.3911
+(current best)
+Mean test MAE : 13.7659
+MAE :  3 : 12.9872, 6 : 13.7893, 12 : 15.0046, avg : 13.7856
+
+Epoch 041 training start.
+mean train mae : 13.8924
+mean valid mae : 13.8926
+Epoch 041 training end, time : 5.4294
+(current best)
+Mean test MAE : 13.8009
+MAE :  3 : 12.9839, 6 : 13.8291, 12 : 15.0270, avg : 13.8195
+
+Epoch 042 training start.
+mean train mae : 13.8695
+mean valid mae : 13.8965
+Epoch 042 training end, time : 5.1136
+
+Epoch 043 training start.
+mean train mae : 13.8771
+mean valid mae : 13.8515
+Epoch 043 training end, time : 5.7316
+(current best)
+Mean test MAE : 13.7478
+MAE :  3 : 12.9668, 6 : 13.7972, 12 : 14.9734, avg : 13.7665
+
+Epoch 044 training start.
+mean train mae : 13.8500
+mean valid mae : 13.8846
+Epoch 044 training end, time : 5.2353
+
+Epoch 045 training start.
+mean train mae : 13.8548
+mean valid mae : 13.8837
+Epoch 045 training end, time : 5.3990
+
+Epoch 046 training start.
+mean train mae : 13.8269
+mean valid mae : 13.8277
+Epoch 046 training end, time : 5.7915
+(current best)
+Mean test MAE : 13.7230
+MAE :  3 : 12.9201, 6 : 13.7625, 12 : 14.9310, avg : 13.7417
+
+Epoch 047 training start.
+mean train mae : 13.8058
+mean valid mae : 13.8456
+Epoch 047 training end, time : 5.2742
+
+Epoch 048 training start.
+mean train mae : 13.8182
+mean valid mae : 13.8175
+Epoch 048 training end, time : 5.1287
+(current best)
+Mean test MAE : 13.6995
+MAE :  3 : 12.9222, 6 : 13.7227, 12 : 14.9360, avg : 13.7194
+
+Epoch 049 training start.
+mean train mae : 13.8015
+mean valid mae : 13.8171
+Epoch 049 training end, time : 5.7901
+(current best)
+Mean test MAE : 13.7147
+MAE :  3 : 12.9492, 6 : 13.7212, 12 : 14.9087, avg : 13.7340
+
+Epoch 050 training start.
+mean train mae : 13.7802
+mean valid mae : 13.8147
+Epoch 050 training end, time : 5.3653
+(current best)
+Mean test MAE : 13.7110
+MAE :  3 : 12.9166, 6 : 13.7479, 12 : 14.9409, avg : 13.7303
+
+Epoch 051 training start.
+mean train mae : 13.7806
+mean valid mae : 13.8228
+Epoch 051 training end, time : 5.3225
+
+Epoch 052 training start.
+mean train mae : 13.7724
+mean valid mae : 13.8863
+Epoch 052 training end, time : 5.1271
+
+Epoch 053 training start.
+mean train mae : 13.7854
+mean valid mae : 13.8016
+Epoch 053 training end, time : 5.2559
+(current best)
+Mean test MAE : 13.7096
+MAE :  3 : 12.9102, 6 : 13.7375, 12 : 14.9246, avg : 13.7284
+
+Epoch 054 training start.
+mean train mae : 13.7363
+mean valid mae : 13.8514
+Epoch 054 training end, time : 5.4857
+
+Epoch 055 training start.
+mean train mae : 13.7369
+mean valid mae : 13.8083
+Epoch 055 training end, time : 5.3257
+
+Epoch 056 training start.
+mean train mae : 13.7364
+mean valid mae : 13.8027
+Epoch 056 training end, time : 5.7380
+
+Epoch 057 training start.
+mean train mae : 13.7232
+mean valid mae : 13.8239
+Epoch 057 training end, time : 5.1142
+
+Epoch 058 training start.
+mean train mae : 13.7091
+mean valid mae : 13.7704
+Epoch 058 training end, time : 5.2752
+(current best)
+Mean test MAE : 13.6599
+MAE :  3 : 12.9074, 6 : 13.6941, 12 : 14.8300, avg : 13.6794
+
+Epoch 059 training start.
+mean train mae : 13.7182
+mean valid mae : 13.7616
+Epoch 059 training end, time : 5.7548
+(current best)
+Mean test MAE : 13.6686
+MAE :  3 : 12.8723, 6 : 13.7066, 12 : 14.8702, avg : 13.6877
+
+Epoch 060 training start.
+mean train mae : 13.7029
+mean valid mae : 13.7801
+Epoch 060 training end, time : 5.7867
+
+Epoch 061 training start.
+mean train mae : 13.7052
+mean valid mae : 13.7950
+Epoch 061 training end, time : 5.4891
+
+Epoch 062 training start.
+mean train mae : 13.6964
+mean valid mae : 13.7868
+Epoch 062 training end, time : 5.2249
+
+Epoch 063 training start.
+mean train mae : 13.7168
+mean valid mae : 13.7603
+Epoch 063 training end, time : 5.2432
+(current best)
+Mean test MAE : 13.6754
+MAE :  3 : 12.8938, 6 : 13.7127, 12 : 14.8814, avg : 13.6943
+
+Epoch 064 training start.
+mean train mae : 13.7078
+mean valid mae : 13.7502
+Epoch 064 training end, time : 5.3984
+(current best)
+Mean test MAE : 13.6622
+MAE :  3 : 12.8670, 6 : 13.6846, 12 : 14.8632, avg : 13.6813
+
+Epoch 065 training start.
+mean train mae : 13.6856
+mean valid mae : 13.8100
+Epoch 065 training end, time : 5.5650
+
+Epoch 066 training start.
+mean train mae : 13.6847
+mean valid mae : 13.7538
+Epoch 066 training end, time : 5.0957
+
+Epoch 067 training start.
+mean train mae : 13.6465
+mean valid mae : 13.7344
+Epoch 067 training end, time : 5.6621
+(current best)
+Mean test MAE : 13.6548
+MAE :  3 : 12.8542, 6 : 13.6813, 12 : 14.8586, avg : 13.6734
+
+Epoch 068 training start.
+mean train mae : 13.6564
+mean valid mae : 13.7456
+Epoch 068 training end, time : 5.6131
+
+Epoch 069 training start.
+mean train mae : 13.6331
+mean valid mae : 13.8031
+Epoch 069 training end, time : 5.4350
+
+Epoch 070 training start.
+mean train mae : 13.6552
+mean valid mae : 13.7403
+Epoch 070 training end, time : 5.3564
+
+Epoch 071 training start.
+mean train mae : 13.6379
+mean valid mae : 13.7541
+Epoch 071 training end, time : 5.2433
+
+Epoch 072 training start.
+mean train mae : 13.6322
+mean valid mae : 13.7222
+Epoch 072 training end, time : 5.1326
+(current best)
+Mean test MAE : 13.6268
+MAE :  3 : 12.8318, 6 : 13.6540, 12 : 14.8263, avg : 13.6454
+
+Epoch 073 training start.
+mean train mae : 13.6331
+mean valid mae : 13.7361
+Epoch 073 training end, time : 5.1886
+
+Epoch 074 training start.
+mean train mae : 13.6088
+mean valid mae : 13.7367
+Epoch 074 training end, time : 5.2129
+
+Epoch 075 training start.
+mean train mae : 13.6050
+mean valid mae : 13.7464
+Epoch 075 training end, time : 5.9243
+
+Epoch 076 training start.
+mean train mae : 13.6051
+mean valid mae : 13.7422
+Epoch 076 training end, time : 5.7813
+
+Epoch 077 training start.
+mean train mae : 13.6104
+mean valid mae : 13.7556
+Epoch 077 training end, time : 5.4185
+
+Epoch 078 training start.
+mean train mae : 13.5822
+mean valid mae : 13.7463
+Epoch 078 training end, time : 5.4450
+
+Epoch 079 training start.
+mean train mae : 13.5840
+mean valid mae : 13.7367
+Epoch 079 training end, time : 5.1885
+
+Epoch 080 training start.
+mean train mae : 13.5784
+mean valid mae : 13.7461
+Epoch 080 training end, time : 5.6113
+
+Epoch 081 training start.
+mean train mae : 13.5768
+mean valid mae : 13.7093
+Epoch 081 training end, time : 5.5738
+(current best)
+Mean test MAE : 13.6360
+MAE :  3 : 12.8571, 6 : 13.6691, 12 : 14.8147, avg : 13.6547
+
+Epoch 082 training start.
+mean train mae : 13.5506
+mean valid mae : 13.7147
+Epoch 082 training end, time : 5.3316
+
+Epoch 083 training start.
+mean train mae : 13.5596
+mean valid mae : 13.6897
+Epoch 083 training end, time : 5.1875
+(current best)
+Mean test MAE : 13.6217
+MAE :  3 : 12.8271, 6 : 13.6772, 12 : 14.8193, avg : 13.6403
+
+Epoch 084 training start.
+mean train mae : 13.5794
+mean valid mae : 13.7246
+Epoch 084 training end, time : 5.5425
+
+Epoch 085 training start.
+mean train mae : 13.5471
+mean valid mae : 13.6946
+Epoch 085 training end, time : 5.5280
+
+Epoch 086 training start.
+mean train mae : 13.5615
+mean valid mae : 13.6776
+Epoch 086 training end, time : 5.9214
+(current best)
+Mean test MAE : 13.5883
+MAE :  3 : 12.8139, 6 : 13.6297, 12 : 14.7801, avg : 13.6075
+
+Epoch 087 training start.
+mean train mae : 13.5442
+mean valid mae : 13.6731
+Epoch 087 training end, time : 5.2054
+(current best)
+Mean test MAE : 13.6088
+MAE :  3 : 12.8072, 6 : 13.6218, 12 : 14.8097, avg : 13.6273
+
+Epoch 088 training start.
+mean train mae : 13.5401
+mean valid mae : 13.7067
+Epoch 088 training end, time : 5.3460
+
+Epoch 089 training start.
+mean train mae : 13.5250
+mean valid mae : 13.6956
+Epoch 089 training end, time : 5.5897
+
+Epoch 090 training start.
+mean train mae : 13.5352
+mean valid mae : 13.6851
+Epoch 090 training end, time : 5.8766
+
+Epoch 091 training start.
+mean train mae : 13.5541
+mean valid mae : 13.7137
+Epoch 091 training end, time : 5.3964
+
+Epoch 092 training start.
+mean train mae : 13.5156
+mean valid mae : 13.6627
+Epoch 092 training end, time : 5.2286
+(current best)
+Mean test MAE : 13.5853
+MAE :  3 : 12.8040, 6 : 13.6606, 12 : 14.7473, avg : 13.6046
+
+Epoch 093 training start.
+mean train mae : 13.5114
+mean valid mae : 13.6719
+Epoch 093 training end, time : 5.5906
+
+Epoch 094 training start.
+mean train mae : 13.5196
+mean valid mae : 13.6992
+Epoch 094 training end, time : 5.6966
+
+Epoch 095 training start.
+mean train mae : 13.5033
+mean valid mae : 13.6547
+Epoch 095 training end, time : 5.4700
+(current best)
+Mean test MAE : 13.5785
+MAE :  3 : 12.8103, 6 : 13.6223, 12 : 14.7383, avg : 13.5981
+
+Epoch 096 training start.
+mean train mae : 13.5089
+mean valid mae : 13.6937
+Epoch 096 training end, time : 5.3504
+
+Epoch 097 training start.
+mean train mae : 13.4905
+mean valid mae : 13.6881
+Epoch 097 training end, time : 5.2897
+
+Epoch 098 training start.
+mean train mae : 13.4969
+mean valid mae : 13.6750
+Epoch 098 training end, time : 5.4015
+
+Epoch 099 training start.
+mean train mae : 13.4900
+mean valid mae : 13.6968
+Epoch 099 training end, time : 6.0461
+
+Epoch 100 training start.
+mean train mae : 13.4701
+mean valid mae : 13.6568
+Epoch 100 training end, time : 5.7341
+
+Epoch 101 training start.
+mean train mae : 13.4521
+mean valid mae : 13.6968
+Epoch 101 training end, time : 5.2877
+
+Epoch 102 training start.
+mean train mae : 13.4796
+mean valid mae : 13.6622
+Epoch 102 training end, time : 5.2903
+
+Epoch 103 training start.
+mean train mae : 13.4688
+mean valid mae : 13.6625
+Epoch 103 training end, time : 5.4431
+
+Epoch 104 training start.
+mean train mae : 13.4831
+mean valid mae : 13.6702
+Epoch 104 training end, time : 5.2409
+
+Epoch 105 training start.
+mean train mae : 13.4659
+mean valid mae : 13.7004
+Epoch 105 training end, time : 5.5429
+
+Epoch 106 training start.
+mean train mae : 13.4522
+mean valid mae : 13.6604
+Epoch 106 training end, time : 5.4658
+
+Epoch 107 training start.
+mean train mae : 13.4624
+mean valid mae : 13.6712
+Epoch 107 training end, time : 5.5947
+
+Epoch 108 training start.
+mean train mae : 13.4524
+mean valid mae : 13.6830
+Epoch 108 training end, time : 5.4666
+
+Epoch 109 training start.
+mean train mae : 13.4593
+mean valid mae : 13.6813
+Epoch 109 training end, time : 5.2550
+
+Epoch 110 training start.
+mean train mae : 13.4444
+mean valid mae : 13.6449
+Epoch 110 training end, time : 5.1055
+(current best)
+Mean test MAE : 13.5889
+MAE :  3 : 12.7669, 6 : 13.6215, 12 : 14.8159, avg : 13.6076
+
+Epoch 111 training start.
+mean train mae : 13.4182
+mean valid mae : 13.6496
+Epoch 111 training end, time : 5.5805
+
+Epoch 112 training start.
+mean train mae : 13.4350
+mean valid mae : 13.6580
+Epoch 112 training end, time : 5.0485
+
+Epoch 113 training start.
+mean train mae : 13.4242
+mean valid mae : 13.6371
+Epoch 113 training end, time : 5.2261
+(current best)
+Mean test MAE : 13.5670
+MAE :  3 : 12.7804, 6 : 13.6259, 12 : 14.7215, avg : 13.5861
+
+Epoch 114 training start.
+mean train mae : 13.4339
+mean valid mae : 13.6461
+Epoch 114 training end, time : 4.8597
+
+Epoch 115 training start.
+mean train mae : 13.4254
+mean valid mae : 13.6661
+Epoch 115 training end, time : 5.2960
+
+Epoch 116 training start.
+mean train mae : 13.4020
+mean valid mae : 13.6627
+Epoch 116 training end, time : 5.0597
+
+Epoch 117 training start.
+mean train mae : 13.4160
+mean valid mae : 13.6099
+Epoch 117 training end, time : 5.5011
+(current best)
+Mean test MAE : 13.5373
+MAE :  3 : 12.7447, 6 : 13.5906, 12 : 14.6613, avg : 13.5562
+
+Epoch 118 training start.
+mean train mae : 13.3855
+mean valid mae : 13.6281
+Epoch 118 training end, time : 5.5366
+
+Epoch 119 training start.
+mean train mae : 13.3988
+mean valid mae : 13.6258
+Epoch 119 training end, time : 5.8305
+
+Epoch 120 training start.
+mean train mae : 13.4156
+mean valid mae : 13.6316
+Epoch 120 training end, time : 5.7614
+
+Epoch 121 training start.
+mean train mae : 13.4086
+mean valid mae : 13.6239
+Epoch 121 training end, time : 5.2589
+
+Epoch 122 training start.
+mean train mae : 13.3930
+mean valid mae : 13.6466
+Epoch 122 training end, time : 4.9431
+
+Epoch 123 training start.
+mean train mae : 13.4035
+mean valid mae : 13.6799
+Epoch 123 training end, time : 4.9034
+
+Epoch 124 training start.
+mean train mae : 13.3818
+mean valid mae : 13.6406
+Epoch 124 training end, time : 5.1764
+
+Epoch 125 training start.
+mean train mae : 13.3793
+mean valid mae : 13.6332
+Epoch 125 training end, time : 5.2228
+
+Epoch 126 training start.
+mean train mae : 13.3757
+mean valid mae : 13.6785
+Epoch 126 training end, time : 5.8485
+
+Epoch 127 training start.
+mean train mae : 13.3574
+mean valid mae : 13.6746
+Epoch 127 training end, time : 5.4305
+
+Epoch 128 training start.
+mean train mae : 13.3536
+mean valid mae : 13.6148
+Epoch 128 training end, time : 5.3555
+
+Epoch 129 training start.
+mean train mae : 13.3649
+mean valid mae : 13.6017
+Epoch 129 training end, time : 5.2455
+(current best)
+Mean test MAE : 13.5397
+MAE :  3 : 12.7366, 6 : 13.5835, 12 : 14.7018, avg : 13.5585
+
+Epoch 130 training start.
+mean train mae : 13.3453
+mean valid mae : 13.5833
+Epoch 130 training end, time : 5.1681
+(current best)
+Mean test MAE : 13.5136
+MAE :  3 : 12.7788, 6 : 13.5604, 12 : 14.6459, avg : 13.5327
+
+Epoch 131 training start.
+mean train mae : 13.3429
+mean valid mae : 13.6242
+Epoch 131 training end, time : 4.8855
+
+Epoch 132 training start.
+mean train mae : 13.3513
+mean valid mae : 13.6217
+Epoch 132 training end, time : 5.3655
+
+Epoch 133 training start.
+mean train mae : 13.3544
+mean valid mae : 13.6214
+Epoch 133 training end, time : 5.3359
+
+Epoch 134 training start.
+mean train mae : 13.3510
+mean valid mae : 13.6040
+Epoch 134 training end, time : 5.1125
+
+Epoch 135 training start.
+mean train mae : 13.3507
+mean valid mae : 13.5917
+Epoch 135 training end, time : 5.1502
+
+Epoch 136 training start.
+mean train mae : 13.3229
+mean valid mae : 13.6198
+Epoch 136 training end, time : 5.7877
+
+Epoch 137 training start.
+mean train mae : 13.3260
+mean valid mae : 13.6562
+Epoch 137 training end, time : 5.3386
+
+Epoch 138 training start.
+mean train mae : 13.3504
+mean valid mae : 13.6319
+Epoch 138 training end, time : 5.5457
+
+Epoch 139 training start.
+mean train mae : 13.3266
+mean valid mae : 13.6254
+Epoch 139 training end, time : 5.3538
+
+Epoch 140 training start.
+mean train mae : 13.3387
+mean valid mae : 13.6653
+Epoch 140 training end, time : 5.3146
+
+Epoch 141 training start.
+mean train mae : 13.3395
+mean valid mae : 13.6196
+Epoch 141 training end, time : 5.3979
+
+Epoch 142 training start.
+mean train mae : 13.3284
+mean valid mae : 13.6123
+Epoch 142 training end, time : 5.8145
+
+Epoch 143 training start.
+mean train mae : 13.2976
+mean valid mae : 13.6025
+Epoch 143 training end, time : 6.1195
+
+Epoch 144 training start.
+mean train mae : 13.3149
+mean valid mae : 13.6595
+Epoch 144 training end, time : 5.5065
+
+Epoch 145 training start.
+mean train mae : 13.3062
+mean valid mae : 13.6507
+Epoch 145 training end, time : 5.0005
+
+Epoch 146 training start.
+mean train mae : 13.3199
+mean valid mae : 13.5878
+Epoch 146 training end, time : 5.1074
+
+Epoch 147 training start.
+mean train mae : 13.3079
+mean valid mae : 13.6123
+Epoch 147 training end, time : 5.0824
+
+Epoch 148 training start.
+mean train mae : 13.3019
+mean valid mae : 13.6132
+Epoch 148 training end, time : 6.2967
+
+Epoch 149 training start.
+mean train mae : 13.3098
+mean valid mae : 13.6089
+Epoch 149 training end, time : 4.9487
+
+Epoch 150 training start.
+mean train mae : 13.2936
+mean valid mae : 13.5755
+Epoch 150 training end, time : 4.9680
+(current best)
+Mean test MAE : 13.5058
+MAE :  3 : 12.7381, 6 : 13.5637, 12 : 14.6348, avg : 13.5254
+
+Epoch 151 training start.
+mean train mae : 13.2873
+mean valid mae : 13.6197
+Epoch 151 training end, time : 5.1583
+
+Epoch 152 training start.
+mean train mae : 13.2764
+mean valid mae : 13.6055
+Epoch 152 training end, time : 5.0125
+
+Epoch 153 training start.
+mean train mae : 13.2843
+mean valid mae : 13.5754
+Epoch 153 training end, time : 5.2405
+(current best)
+Mean test MAE : 13.5211
+MAE :  3 : 12.7791, 6 : 13.6064, 12 : 14.6399, avg : 13.5401
+
+Epoch 154 training start.
+mean train mae : 13.2850
+mean valid mae : 13.5579
+Epoch 154 training end, time : 5.3032
+(current best)
+Mean test MAE : 13.5051
+MAE :  3 : 12.7151, 6 : 13.5434, 12 : 14.6304, avg : 13.5235
+
+Epoch 155 training start.
+mean train mae : 13.2734
+mean valid mae : 13.5904
+Epoch 155 training end, time : 5.1918
+
+Epoch 156 training start.
+mean train mae : 13.2739
+mean valid mae : 13.5790
+Epoch 156 training end, time : 5.2406
+
+Epoch 157 training start.
+mean train mae : 13.2437
+mean valid mae : 13.6013
+Epoch 157 training end, time : 5.3504
+
+Epoch 158 training start.
+mean train mae : 13.2666
+mean valid mae : 13.6369
+Epoch 158 training end, time : 5.5022
+
+Epoch 159 training start.
+mean train mae : 13.2807
+mean valid mae : 13.5819
+Epoch 159 training end, time : 5.2074
+
+Epoch 160 training start.
+mean train mae : 13.2516
+mean valid mae : 13.6148
+Epoch 160 training end, time : 5.0437
+
+Epoch 161 training start.
+mean train mae : 13.2890
+mean valid mae : 13.6014
+Epoch 161 training end, time : 5.2241
+
+Epoch 162 training start.
+mean train mae : 13.2403
+mean valid mae : 13.6012
+Epoch 162 training end, time : 5.1742
+
+Epoch 163 training start.
+mean train mae : 13.2576
+mean valid mae : 13.5870
+Epoch 163 training end, time : 5.2118
+
+Epoch 164 training start.
+mean train mae : 13.2400
+mean valid mae : 13.5542
+Epoch 164 training end, time : 5.6477
+(current best)
+Mean test MAE : 13.5179
+MAE :  3 : 12.7514, 6 : 13.5502, 12 : 14.6603, avg : 13.5365
+
+Epoch 165 training start.
+mean train mae : 13.2384
+mean valid mae : 13.6515
+Epoch 165 training end, time : 5.3224
+
+Epoch 166 training start.
+mean train mae : 13.2477
+mean valid mae : 13.6013
+Epoch 166 training end, time : 5.1431
+
+Epoch 167 training start.
+mean train mae : 13.2229
+mean valid mae : 13.6154
+Epoch 167 training end, time : 4.9356
+
+Epoch 168 training start.
+mean train mae : 13.2505
+mean valid mae : 13.5955
+Epoch 168 training end, time : 4.9392
+
+Epoch 169 training start.
+mean train mae : 13.2305
+mean valid mae : 13.5972
+Epoch 169 training end, time : 5.0750
+
+Epoch 170 training start.
+mean train mae : 13.2644
+mean valid mae : 13.5836
+Epoch 170 training end, time : 4.9765
+
+Epoch 171 training start.
+mean train mae : 13.2392
+mean valid mae : 13.5523
+Epoch 171 training end, time : 5.4005
+(current best)
+Mean test MAE : 13.5024
+MAE :  3 : 12.7205, 6 : 13.5664, 12 : 14.6470, avg : 13.5216
+
+Epoch 172 training start.
+mean train mae : 13.2219
+mean valid mae : 13.5797
+Epoch 172 training end, time : 5.3147
+
+Epoch 173 training start.
+mean train mae : 13.2016
+mean valid mae : 13.5750
+Epoch 173 training end, time : 5.3283
+
+Epoch 174 training start.
+mean train mae : 13.2218
+mean valid mae : 13.5403
+Epoch 174 training end, time : 5.0223
+(current best)
+Mean test MAE : 13.4838
+MAE :  3 : 12.7144, 6 : 13.5512, 12 : 14.5948, avg : 13.5033
+
+Epoch 175 training start.
+mean train mae : 13.2330
+mean valid mae : 13.6264
+Epoch 175 training end, time : 5.5459
+
+Epoch 176 training start.
+mean train mae : 13.2287
+mean valid mae : 13.5707
+Epoch 176 training end, time : 5.4429
+
+Epoch 177 training start.
+mean train mae : 13.2240
+mean valid mae : 13.6418
+Epoch 177 training end, time : 5.1868
+
+Epoch 178 training start.
+mean train mae : 13.2143
+mean valid mae : 13.5834
+Epoch 178 training end, time : 5.4376
+
+Epoch 179 training start.
+mean train mae : 13.1960
+mean valid mae : 13.5639
+Epoch 179 training end, time : 5.5933
+
+Epoch 180 training start.
+mean train mae : 13.2188
+mean valid mae : 13.5631
+Epoch 180 training end, time : 5.0126
+
+Epoch 181 training start.
+mean train mae : 13.1998
+mean valid mae : 13.5509
+Epoch 181 training end, time : 5.6322
+
+Epoch 182 training start.
+mean train mae : 13.2111
+mean valid mae : 13.5668
+Epoch 182 training end, time : 5.1804
+
+Epoch 183 training start.
+mean train mae : 13.2049
+mean valid mae : 13.5670
+Epoch 183 training end, time : 5.8174
+
+Epoch 184 training start.
+mean train mae : 13.1950
+mean valid mae : 13.5731
+Epoch 184 training end, time : 5.8062
+
+Epoch 185 training start.
+mean train mae : 13.1898
+mean valid mae : 13.5584
+Epoch 185 training end, time : 5.3868
+
+Epoch 186 training start.
+mean train mae : 13.1942
+mean valid mae : 13.5693
+Epoch 186 training end, time : 5.2136
+
+Epoch 187 training start.
+mean train mae : 13.1943
+mean valid mae : 13.5722
+Epoch 187 training end, time : 5.6072
+
+Epoch 188 training start.
+mean train mae : 13.1798
+mean valid mae : 13.5689
+Epoch 188 training end, time : 5.3552
+
+Epoch 189 training start.
+mean train mae : 13.1596
+mean valid mae : 13.5298
+Epoch 189 training end, time : 5.0027
+(current best)
+Mean test MAE : 13.4860
+MAE :  3 : 12.7256, 6 : 13.5481, 12 : 14.5970, avg : 13.5053
+
+Epoch 190 training start.
+mean train mae : 13.1798
+mean valid mae : 13.6037
+Epoch 190 training end, time : 4.9756
+
+Epoch 191 training start.
+mean train mae : 13.1748
+mean valid mae : 13.5345
+Epoch 191 training end, time : 5.1058
+
+Epoch 192 training start.
+mean train mae : 13.2033
+mean valid mae : 13.5642
+Epoch 192 training end, time : 5.0072
+
+Epoch 193 training start.
+mean train mae : 13.1734
+mean valid mae : 13.5585
+Epoch 193 training end, time : 4.9581
+
+Epoch 194 training start.
+mean train mae : 13.1793
+mean valid mae : 13.5713
+Epoch 194 training end, time : 4.9550
+
+Epoch 195 training start.
+mean train mae : 13.1614
+mean valid mae : 13.5876
+Epoch 195 training end, time : 4.9117
+
+Epoch 196 training start.
+mean train mae : 13.1591
+mean valid mae : 13.5788
+Epoch 196 training end, time : 5.1370
+
+Epoch 197 training start.
+mean train mae : 13.1622
+mean valid mae : 13.5864
+Epoch 197 training end, time : 5.6976
+
+Epoch 198 training start.
+mean train mae : 13.1689
+mean valid mae : 13.5834
+Epoch 198 training end, time : 5.2226
+
+Epoch 199 training start.
+mean train mae : 13.1543
+mean valid mae : 13.5448
+Epoch 199 training end, time : 5.9889
+
+Epoch 200 training start.
+mean train mae : 13.1370
+mean valid mae : 13.5573
+Epoch 200 training end, time : 5.0102
+Best loss on epoch 189, with path [../garage/PEMS08/pems08_seed_595_13.53.pth]
+Mean test MAE : 13.4860
+MAE :  3 : 12.7256, 6 : 13.5481, 12 : 14.5970, avg : 13.5053
+End training on 1773333774.0255, total time : 1105.8091, seed : 595
+
+
