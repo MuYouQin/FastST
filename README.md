@@ -2,6 +2,8 @@
 # This is a source code of undergraduate thesis
 
 ## 文件结构：（数据集名字以XXX替代）
+#### /data/XXX
+存储数据集，本实验单场景预测数据采用PatchSTG论文中数据，下载路径见PatchSTG项目的readme.md文件，跨城市泛化数据未上传，后续补充
 #### /config
 存储配置文件，每个数据集各一个XXX.conf
 #### /garage/XXX
