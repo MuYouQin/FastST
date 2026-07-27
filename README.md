@@ -1,43 +1,71 @@
-# 这是本科毕业设计源码
-# This is a source code of undergraduate thesis
+# This is the source code of an undergraduate thesis project
 
-## 文件结构：（数据集名字以XXX替代）
+## File Structure
+（datasets name is replaced by XXX）
+
 #### /data/XXX
-存储数据集，本实验单场景预测数据采用PatchSTG论文中数据，下载路径见PatchSTG项目的readme.md文件，跨城市泛化数据未上传，后续补充
+Stores the datasets. our datasets are available on Google Drive
+
 #### /config
-存储配置文件，每个数据集各一个XXX.conf
+Stores the configuration files for each dataset, named as XXX.conf
+
 #### /garage/XXX
-存储模型训练权值，其中/garage/XXX/perma为手动移动的预训练权值
+Stores the model checkpoint (.pth files).
+
+The directory `/garage/XXX/perma` stores the manually transferred pretrained weights.
+
 #### /img/XXX
-存储训练过程的loss.csv和3、6、12步的原始值与预测值，以及对应的图片形式图表
+Stores training loss and prediction results.
+
+This directory contains `loss.csv`, the original and predicted values at 3, 6, and 12 prediction steps, as well as the corresponding visualization plots.
+
 #### /lib
-存储调用的函数（如数据预处理函数和损失函数等）
+Stores utility functions, including data preprocessing functions, loss functions, and other auxiliary modules.
+
 #### /log
-存储日志文件，每个数据集一个XXX.log
+Stores log files. Each dataset has a corresponding log file named XXX.log.
+
 #### /model
-存储模型类以及训练函数，其中：
-my_model.py，单场景预测模型
-model_lora.py，跨城市泛化模型
+Stores model classes and training scripts, including:
 
-main.py，单场景预测主函数
-pretrain.py，跨城市预测预训练函数
-fine_train.py，跨城市预测泛化函数
+- `my_model.py`: Single-scenario forecasting model.
+- `model_lora.py`: Cross-city generalization model.
 
-## 训练方法
-均在/model文件夹下输入指令，假设数据集XXX，cuda号N，随机数种子SEED
+- `main.py`: Main function for single-scenario forecasting.
+- `pretrain.py`: Pretraining function for cross-city forecasting.
+- `fine_train.py`: Generalization function for cross-city forecasting.
 
-单场景预测调用：
+---
+
+## Training
+
+All commands should be executed in the `/model` directory.
+
+Assume the dataset name is `XXX`, the GPU index is `N`, and the random seed is `SEED`.
+
+### Single-scenario forecasting
+```bash
 python main.py -g cuda:N -d XXX -s SEED
+```
 
-单场景预测（仅测试，权值路径PATH）：
+### Single-scenario forecasting(test only)
+Given the checkpoint path `PATH`
+
+```bash
 python main.py -g cuda:N -d XXX --test_only -p PATH
+```
 
-跨城市预训练：
+### Cross-city pretraining
+```bash
 python pretrain.py -g cuda:N -s SEED
+```
 
-跨城市泛化（预训练权值路径PATH）：
+### Cross-city generalization
+Given the pretrained checkpoint path `PATH`
+
+```bash
 python fine_train.py -g cuda:N -d XXX -s SEED -p PATH
-
+```
 
 
 
