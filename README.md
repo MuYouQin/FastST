@@ -4,7 +4,7 @@
 （datasets name is replaced by XXX）
 
 #### /data/XXX
-Stores the datasets. our datasets are available on Google Drive
+Stores the datasets. our datasets are available on [Google Drive](https://drive.google.com/drive/folders/1JG2fxjSSM6RSyB3nDeoexiLk4M5LXZdX?usp=sharing)
 
 #### /config
 Stores the configuration files for each dataset, named as XXX.conf
